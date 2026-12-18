@@ -1,0 +1,913 @@
+Order ID,Order Date,Ship Mode,Segment,City,Category,Sub-Category,Quantity,Discount,Sales,Profit
+ORD-5001,23-10-2025,Standard,Home Office,Chennai,Furniture,Shelves,9,0.1,2839.65,418.59
+ORD-5002,13-03-2025,Standard,Consumer,Hyderabad,Office Supplies,Pens,7,0.2,506.54,41.34
+ORD-5003,23-04-2025,Same Day,Consumer,Bengaluru,Office Supplies,Binders,5,0.0,302.46,87.36
+ORD-5004,20-09-2025,Same Day,Consumer,Mumbai,Office Supplies,Binders,7,0.0,525.91,173.01
+ORD-5005,08-02-2025,Standard,Consumer,Bengaluru,Office Supplies,Paper,3,0.3,131.55,1.22
+ORD-5006,26-06-2025,Second Class,Consumer,Bengaluru,Furniture,Chairs,8,0.0,4097.37,1130.81
+ORD-5007,06-08-2025,Second Class,Consumer,Kolkata,Office Supplies,Paper,4,0.0,153.91,39.72
+ORD-5008,06-06-2024,Standard,Consumer,Hyderabad,Furniture,Tables,4,0.2,1311.31,216.66
+ORD-5009,08-02-2024,Second Class,Consumer,Mumbai,Office Supplies,Binders,7,0.0,220.28,71.07
+ORD-5010,29-07-2024,Second Class,Consumer,Hyderabad,Furniture,Chairs,5,0.0,1228.76,339.38
+ORD-5011,18-07-2024,Standard,Corporate,Bengaluru,Furniture,Chairs,1,0.3,394.23,-18.08
+ORD-5012,03-09-2025,Standard,Corporate,Hyderabad,Office Supplies,Pens,3,0.0,111.18,27.62
+ORD-5013,30-09-2025,Second Class,Corporate,Kolkata,Furniture,Chairs,11,0.0,3806.72,1154.12
+ORD-5014,04-01-2024,Second Class,Corporate,Bengaluru,Furniture,Chairs,4,0.3,904.76,-17.06
+ORD-5015,15-12-2024,Standard,Consumer,Chennai,Office Supplies,Paper,5,0.0,331.01,104.5
+ORD-5016,28-07-2025,Second Class,Consumer,Bengaluru,Furniture,Tables,2,0.0,497.66,146.54
+ORD-5017,02-04-2024,Standard,Corporate,Kolkata,Office Supplies,Binders,1,0.3,40.64,0.88
+ORD-5018,11-07-2025,Standard,Corporate,Mumbai,Office Supplies,Binders,10,0.0,716.04,219.21
+ORD-5019,24-03-2024,Standard,Home Office,,Furniture,Chairs,7,0.4,2498.85,-150.07
+ORD-5020,23-11-2024,Second Class,Home Office,Chennai,Office Supplies,Paper,10,0.2,596.3,39.23
+ORD-5021,25-07-2025,Standard,Consumer,Hyderabad,Technology,Phones,10,0.2,7279.56,633.08
+ORD-5022,31-07-2024,First Class,Corporate,Hyderabad,Furniture,Chairs,4,0.0,809.63,302.47
+ORD-5023,27-08-2024,Same Day,Consumer,Delhi,Office Supplies,Pens,6,0.0,336.77,78.02
+ORD-5024,13-07-2024,Standard,Corporate,Chennai,Office Supplies,Paper,8,0.2,466.16,37.77
+ORD-5025,18-05-2025,Standard,Home Office,Kolkata,Office Supplies,Binders,9,0.2,589.84,84.13
+ORD-5026,27-06-2024,Standard,Corporate,Kolkata,Office Supplies,Pens,6,0.0,340.22,93.09
+ORD-5027,24-11-2025,Standard,Consumer,Mumbai,Office Supplies,Binders,1,0.0,38.38,9.5
+ORD-5028,07-11-2024,First Class,Consumer,Mumbai,Office Supplies,Pens,4,0.0,136.04,30.89
+ORD-5029,30-11-2024,Standard,Consumer,,Furniture,Tables,4,0.0,1670.52,503.56
+ORD-5030,19-12-2024,Standard,Corporate,Hyderabad,Technology,Laptops,4,0.1,2106.32,486.13
+ORD-5031,11-02-2025,Second Class,Corporate,Delhi,Technology,Accessories,7,0.1,2796.24,
+ORD-5032,22-01-2025,Standard,Corporate,Delhi,Technology,Accessories,11,0.1,3270.59,628.45
+ORD-5033,22-12-2024,Standard,Consumer,Bengaluru,Furniture,Tables,2,0.0,709.79,228.41
+ORD-5034,27-11-2025,Standard,Corporate,Bengaluru,Office Supplies,Paper,4,0.0,157.07,37.49
+ORD-5035,19-07-2025,Standard,Consumer,Chennai,Furniture,Chairs,3,0.0,1339.6,384.09
+ORD-5036,08-07-2025,Standard,Home Office,Hyderabad,Furniture,Tables,7,0.0,2266.69,573.26
+ORD-5037,05-05-2025,Second Class,Home Office,Mumbai,Furniture,Tables,9,0.0,4069.18,1167.67
+ORD-5038,11-03-2025,Standard,Consumer,Mumbai,Office Supplies,Binders,11,0.3,397.12,15.9
+ORD-5039,26-08-2024,Standard,Corporate,Kolkata,Office Supplies,Paper,6,0.0,295.99,95.54
+ORD-5040,23-11-2025,Second Class,Corporate,Hyderabad,Office Supplies,Paper,4,0.0,158.6,38.13
+ORD-5041,22-11-2024,Standard,Consumer,Hyderabad,Furniture,Tables,3,0.2,1255.33,189.18
+ORD-5042,30-05-2024,Second Class,Consumer,Hyderabad,Technology,Accessories,9,0.4,4214.35,-417.12
+ORD-5043,14-08-2025,Second Class,Consumer,Mumbai,Office Supplies,Binders,1,0.2,44.41,2.62
+ORD-5044,22-04-2024,Second Class,Corporate,Bengaluru,Furniture,Shelves,2,0.1,861.28,157.77
+ORD-5045,23-08-2025,Standard,Consumer,Chennai,Office Supplies,Pens,1,0.0,64.79,
+ORD-5046,04-03-2025,Standard,Consumer,,Technology,Phones,9,0.1,3886.27,739.1
+ORD-5047,21-03-2024,First Class,Corporate,Hyderabad,Office Supplies,Pens,10,0.0,597.49,174.22
+ORD-5048,31-01-2024,First Class,Consumer,Delhi,Furniture,Chairs,9,0.2,2471.1,227.3
+ORD-5049,07-11-2024,Same Day,Corporate,Bengaluru,Furniture,Chairs,4,0.2,1840.63,223.54
+ORD-5050,25-01-2024,Standard,Consumer,Kolkata,Technology,Accessories,10,0.1,3552.99,630.35
+ORD-5051,09-04-2024,First Class,Consumer,Mumbai,Furniture,Chairs,1,0.3,433.73,4.41
+ORD-5052,26-12-2024,First Class,Consumer,Delhi,Office Supplies,Pens,11,0.2,371.25,15.73
+ORD-5053,10-11-2025,Standard,Consumer,Delhi,Office Supplies,Paper,7,0.2,482.82,49.11
+ORD-5054,22-11-2024,First Class,Home Office,Mumbai,Furniture,Tables,8,0.0,2277.99,560.29
+ORD-5055,19-07-2025,First Class,Corporate,Bengaluru,Office Supplies,Paper,2,0.0,104.95,27.5
+ORD-5056,04-10-2025,Standard,Consumer,Bengaluru,Furniture,Shelves,11,0.0,4664.85,1288.68
+ORD-5057,30-07-2025,Standard,Consumer,Delhi,Furniture,Shelves,5,0.3,8332.31,21.0
+ORD-5058,16-03-2025,Standard,Corporate,Kolkata,Furniture,Shelves,4,0.2,1110.44,37.9
+ORD-5059,04-11-2024,Standard,Home Office,Kolkata,Technology,Accessories,10,0.3,3247.04,-170.59
+ORD-5060,25-12-2024,Second Class,Home Office,Kolkata,Furniture,Shelves,6,0.2,2474.21,217.54
+ORD-5061,05-07-2024,Standard,Consumer,Bengaluru,Office Supplies,Pens,2,0.2,75.47,8.98
+ORD-5062,13-12-2024,First Class,Consumer,Bengaluru,Office Supplies,Binders,3,0.1,154.81,31.64
+ORD-5063,22-09-2024,First Class,Consumer,Chennai,Technology,Phones,4,0.2,1613.53,218.97
+ORD-5064,22-06-2024,Standard,Consumer,Delhi,Office Supplies,Paper,1,0.0,38.12,12.66
+ORD-5065,26-11-2025,Standard,Consumer,Delhi,Office Supplies,Binders,6,0.2,472.26,56.6
+ORD-5066,09-01-2024,First Class,Consumer,Hyderabad,Furniture,Tables,5,0.0,1513.52,422.58
+ORD-5067,09-03-2024,Second Class,Corporate,Hyderabad,Technology,Accessories,8,0.4,3872.56,-469.58
+ORD-5068,14-05-2024,Standard,Corporate,Bengaluru,Office Supplies,Binders,8,0.3,442.74,-12.33
+ORD-5069,09-11-2025,Second Class,Corporate,Chennai,Technology,Phones,2,0.0,1362.15,355.95
+ORD-5070,29-04-2025,Standard,Corporate,Hyderabad,Office Supplies,Pens,9,0.2,396.24,43.86
+ORD-5071,09-09-2025,Standard,Corporate,Bengaluru,Furniture,Shelves,10,0.2,17595.34,273.56
+ORD-5072,20-05-2024,Same Day,Consumer,Hyderabad,Office Supplies,Paper,1,0.0,46.43,13.01
+ORD-5073,19-05-2025,Standard,Consumer,Mumbai,Technology,Phones,9,0.1,3381.84,
+ORD-5074,15-09-2024,First Class,Consumer,Hyderabad,Furniture,Tables,11,0.1,2257.96,485.96
+ORD-5075,08-12-2024,Standard,Consumer,Hyderabad,Furniture,Shelves,5,0.1,2296.44,455.46
+ORD-5076,03-01-2024,Same Day,Consumer,Kolkata,Office Supplies,Paper,3,0.3,148.73,3.26
+ORD-5077,08-03-2025,First Class,Consumer,Kolkata,Technology,Phones,7,0.2,3244.44,
+ORD-5078,04-08-2025,Standard,Consumer,Bengaluru,Office Supplies,Pens,4,0.0,159.38,41.14
+ORD-5079,09-04-2025,Second Class,Consumer,Chennai,Technology,Laptops,3,0.1,1825.61,271.59
+ORD-5080,18-04-2024,First Class,Home Office,Kolkata,Furniture,Tables,10,0.1,3220.42,675.15
+ORD-5081,08-01-2025,Standard,Home Office,Mumbai,Technology,Accessories,7,0.0,2520.53,747.76
+ORD-5082,06-07-2024,Second Class,Corporate,Bengaluru,Technology,Accessories,10,0.0,6284.41,1704.33
+ORD-5083,06-11-2025,Standard,Consumer,Delhi,Furniture,Chairs,8,0.0,4208.85,1108.49
+ORD-5084,08-09-2025,Standard,Consumer,Mumbai,Office Supplies,Paper,9,0.0,686.62,254.83
+ORD-5085,10-05-2024,Standard,Home Office,Kolkata,Office Supplies,Paper,9,0.0,539.08,134.57
+ORD-5086,22-12-2024,Standard,Corporate,Bengaluru,Technology,Laptops,4,0.2,1984.51,181.18
+ORD-5087,19-10-2025,Same Day,Corporate,Delhi,Technology,Laptops,2,0.4,904.36,-62.74
+ORD-5088,16-08-2025,Standard,Corporate,Hyderabad,Furniture,Shelves,6,0.1,2530.57,363.97
+ORD-5089,10-05-2025,Standard,Home Office,Kolkata,Office Supplies,Paper,11,0.1,432.5,84.2
+ORD-5090,23-03-2025,Standard,Corporate,Delhi,Furniture,Tables,10,0.2,3907.37,671.72
+ORD-5091,30-01-2024,Second Class,Consumer,Delhi,Office Supplies,Binders,8,0.2,237.85,32.67
+ORD-5092,03-06-2025,Same Day,Corporate,Mumbai,Office Supplies,Paper,4,0.2,134.37,16.83
+ORD-5093,27-11-2024,Second Class,Home Office,Delhi,Office Supplies,Paper,3,0.0,180.66,54.87
+ORD-5094,05-03-2024,First Class,Consumer,Delhi,Office Supplies,Binders,9,0.3,363.6,5.26
+ORD-5095,20-06-2024,Standard,Consumer,Kolkata,Office Supplies,Pens,5,0.0,279.48,88.97
+ORD-5096,13-01-2025,Second Class,Consumer,Hyderabad,Furniture,Shelves,9,0.0,3838.63,1050.88
+ORD-5097,23-05-2025,Standard,Consumer,Delhi,Technology,Accessories,3,0.1,1945.21,336.69
+ORD-5098,21-12-2024,First Class,Consumer,Mumbai,Furniture,Chairs,6,0.1,2265.19,439.63
+ORD-5099,05-03-2025,Standard,Corporate,Hyderabad,Furniture,Tables,9,0.2,4081.59,556.03
+ORD-5100,01-09-2025,Standard,Corporate,Chennai,Technology,Phones,10,0.0,5967.3,1749.71
+ORD-5101,25-04-2025,First Class,Corporate,Bengaluru,Furniture,Chairs,1,0.3,485.18,17.94
+ORD-5102,09-09-2024,Standard,Corporate,Kolkata,Office Supplies,Binders,5,0.1,328.32,35.8
+ORD-5103,26-03-2025,Standard,Consumer,Delhi,Technology,Accessories,3,0.2,953.5,140.85
+ORD-5104,22-02-2025,Standard,Corporate,Kolkata,Technology,Phones,9,0.1,3627.34,1028.8
+ORD-5105,16-03-2024,First Class,Consumer,Hyderabad,Technology,Phones,9,0.0,3553.03,1184.57
+ORD-5106,11-02-2024,Standard,Consumer,Kolkata,Technology,Accessories,8,0.0,2740.09,732.41
+ORD-5107,07-04-2025,First Class,Consumer,Delhi,Office Supplies,Binders,9,0.1,359.65,56.13
+ORD-5108,28-09-2024,Standard,Corporate,Hyderabad,Technology,Accessories,4,0.1,2434.43,489.56
+ORD-5109,22-02-2025,Second Class,Corporate,Delhi,Technology,Phones,1,0.1,306.94,46.2
+ORD-5110,14-08-2024,Standard,Corporate,Hyderabad,Technology,Accessories,6,0.0,2059.78,636.53
+ORD-5111,06-06-2024,Standard,Corporate,Delhi,Furniture,Shelves,1,0.0,386.69,100.15
+ORD-5112,15-04-2024,Second Class,Consumer,Bengaluru,Technology,Accessories,7,0.1,2391.26,
+ORD-5113,24-09-2024,First Class,Corporate,Chennai,Furniture,Chairs,7,0.0,1887.15,631.22
+ORD-5114,25-07-2025,First Class,Home Office,Bengaluru,Technology,Laptops,6,0.3,4308.24,-307.13
+ORD-5115,07-10-2024,Standard,Consumer,Kolkata,Technology,Laptops,10,0.0,5690.23,1659.9
+ORD-5116,22-09-2024,First Class,Corporate,Hyderabad,Office Supplies,Paper,2,0.4,96.07,-10.37
+ORD-5117,06-02-2025,Standard,Corporate,Mumbai,Technology,Accessories,5,0.3,1744.68,-80.94
+ORD-5118,16-11-2025,Standard,Corporate,Mumbai,Office Supplies,Pens,11,0.0,521.84,133.23
+ORD-5119,01-10-2024,Standard,Corporate,Kolkata,Furniture,Shelves,3,0.2,1392.27,127.03
+ORD-5120,16-02-2025,Standard,Consumer,Mumbai,Furniture,Shelves,11,0.1,4785.07,
+ORD-5121,03-11-2024,Second Class,Consumer,Hyderabad,Office Supplies,Paper,1,0.1,33.39,
+ORD-5122,27-02-2025,Standard,Consumer,Hyderabad,Technology,Accessories,1,0.2,578.03,82.1
+ORD-5123,07-11-2024,Standard,Corporate,Bengaluru,Office Supplies,Binders,3,0.2,137.77,24.9
+ORD-5124,22-03-2025,Second Class,Corporate,Bengaluru,Office Supplies,Pens,11,0.0,693.09,210.63
+ORD-5125,18-01-2025,First Class,Corporate,Kolkata,Office Supplies,Binders,8,0.3,350.38,11.16
+ORD-5126,18-04-2025,Second Class,Consumer,Kolkata,Technology,Accessories,6,0.0,2133.35,596.19
+ORD-5127,31-10-2025,Second Class,Consumer,,Office Supplies,Binders,2,0.0,71.28,16.61
+ORD-5128,15-04-2024,First Class,Consumer,Delhi,Office Supplies,Paper,2,0.1,78.65,16.63
+ORD-5129,28-01-2025,Standard,Corporate,Mumbai,Office Supplies,Binders,10,0.0,677.12,199.99
+ORD-5130,04-11-2024,Same Day,Consumer,Delhi,Technology,Accessories,10,0.1,6240.09,1368.23
+ORD-5131,07-09-2024,Standard,Consumer,Kolkata,Office Supplies,Paper,1,0.1,57.1,16.72
+ORD-5132,16-06-2024,Standard,Consumer,Chennai,Office Supplies,Binders,5,0.1,288.8,63.28
+ORD-5133,06-02-2024,First Class,Home Office,Chennai,Technology,Laptops,7,0.3,2255.09,60.95
+ORD-5134,08-10-2024,Standard,Consumer,Chennai,Furniture,Tables,8,0.3,2374.61,172.11
+ORD-5135,01-08-2025,Standard,Home Office,,Technology,Phones,1,0.0,691.17,156.34
+ORD-5136,08-03-2024,Standard,Consumer,Chennai,Office Supplies,Paper,10,0.0,642.74,150.59
+ORD-5137,11-10-2024,Standard,Consumer,Hyderabad,Office Supplies,Pens,6,0.2,288.96,24.56
+ORD-5138,08-11-2025,Standard,Corporate,Bengaluru,Office Supplies,Paper,6,0.0,425.1,107.89
+ORD-5139,28-10-2025,Standard,Home Office,Kolkata,Office Supplies,Binders,4,0.1,311.5,67.83
+ORD-5140,30-05-2024,Standard,Consumer,Kolkata,Office Supplies,Binders,1,0.2,66.91,5.84
+ORD-5141,06-01-2024,Second Class,Home Office,Mumbai,Office Supplies,Pens,11,0.0,414.83,145.02
+ORD-5142,15-04-2025,Standard,Corporate,Chennai,Office Supplies,Binders,10,0.2,607.06,97.63
+ORD-5143,10-01-2024,Standard,Home Office,Kolkata,Office Supplies,Pens,10,0.2,411.8,53.86
+ORD-5144,29-07-2024,Second Class,Home Office,Chennai,Office Supplies,Binders,8,0.0,381.29,100.87
+ORD-5145,13-12-2024,Standard,Consumer,Chennai,Furniture,Tables,6,0.0,2003.95,610.56
+ORD-5146,03-09-2025,Standard,Home Office,Hyderabad,Furniture,Shelves,11,0.1,3425.13,761.89
+ORD-5147,05-03-2024,First Class,Consumer,Hyderabad,Technology,Laptops,2,0.0,530.77,125.97
+ORD-5148,08-04-2025,Standard,Consumer,Mumbai,Office Supplies,Pens,3,0.2,196.21,22.36
+ORD-5149,08-01-2025,Standard,Consumer,Bengaluru,Office Supplies,Binders,5,0.1,301.77,65.86
+ORD-5150,02-04-2024,Standard,Consumer,Chennai,Furniture,Shelves,9,0.0,3569.68,1030.42
+ORD-5151,14-08-2025,Standard,Consumer,Mumbai,Office Supplies,Binders,4,0.2,162.97,26.54
+ORD-5152,14-08-2025,Standard,Corporate,Kolkata,Office Supplies,Pens,10,0.1,3116.26,106.21
+ORD-5153,03-12-2024,Standard,Consumer,Hyderabad,Furniture,Tables,4,0.0,1478.37,365.12
+ORD-5154,23-10-2025,Standard,Consumer,Chennai,Technology,Phones,4,0.1,2908.01,567.0
+ORD-5155,28-02-2025,Standard,Corporate,Kolkata,Technology,Phones,4,0.1,1939.75,303.72
+ORD-5156,24-09-2025,Second Class,Consumer,Delhi,Technology,Laptops,5,0.3,2029.37,67.34
+ORD-5157,03-11-2025,Standard,Corporate,Mumbai,Furniture,Tables,9,0.0,3739.79,917.42
+ORD-5158,02-02-2025,Standard,Consumer,Hyderabad,Furniture,Chairs,4,0.1,1918.1,435.28
+ORD-5159,15-07-2024,Standard,Corporate,Mumbai,Office Supplies,Paper,6,0.4,378.71,-24.42
+ORD-5160,11-04-2024,Standard,Corporate,Hyderabad,Technology,Laptops,1,0.1,577.79,132.22
+ORD-5161,28-01-2025,Standard,Corporate,Chennai,Office Supplies,Paper,7,0.2,341.58,
+ORD-5162,14-05-2024,Standard,Home Office,Kolkata,Office Supplies,Pens,3,0.0,115.56,25.63
+ORD-5163,09-06-2025,First Class,Home Office,Hyderabad,Office Supplies,Pens,6,0.0,428.66,150.3
+ORD-5164,11-10-2025,First Class,Corporate,Bengaluru,Furniture,Chairs,4,0.0,1886.63,515.23
+ORD-5165,20-06-2024,Standard,Consumer,Kolkata,Technology,Accessories,5,0.3,2886.32,187.81
+ORD-5166,21-01-2025,Second Class,Consumer,Chennai,Office Supplies,Pens,2,0.1,95.73,19.84
+ORD-5167,04-02-2024,Second Class,Corporate,Chennai,Technology,Accessories,6,0.0,2118.44,650.27
+ORD-5168,06-05-2024,Second Class,Corporate,Chennai,Technology,Accessories,9,0.0,3155.09,1114.35
+ORD-5169,21-09-2024,First Class,Corporate,Bengaluru,Office Supplies,Pens,7,0.1,454.43,92.53
+ORD-5170,10-09-2025,Standard,Home Office,Bengaluru,Office Supplies,Binders,5,0.0,379.96,127.67
+ORD-5171,09-11-2025,Second Class,Corporate,Delhi,Technology,Accessories,10,0.1,4842.77,632.6
+ORD-5172,25-03-2025,Standard,Home Office,Bengaluru,Technology,Accessories,7,0.2,4554.54,614.15
+ORD-5173,12-02-2025,Second Class,Corporate,Kolkata,Office Supplies,Binders,7,0.0,334.84,90.52
+ORD-5174,02-02-2025,Second Class,Corporate,Mumbai,Technology,Laptops,4,0.0,1883.92,517.39
+ORD-5175,12-02-2024,Standard,Home Office,Chennai,Office Supplies,Binders,8,0.0,385.81,108.16
+ORD-5176,20-09-2024,First Class,Corporate,Chennai,Technology,Laptops,4,0.0,1452.01,426.69
+ORD-5177,19-11-2025,Standard,Corporate,Hyderabad,Office Supplies,Binders,3,0.2,142.24,23.65
+ORD-5178,14-10-2024,Standard,Home Office,Delhi,Technology,Laptops,9,0.0,3451.18,710.43
+ORD-5179,29-05-2024,Standard,Consumer,Kolkata,Furniture,Shelves,7,0.2,1804.55,
+ORD-5180,16-06-2024,First Class,Corporate,Mumbai,Technology,Phones,6,0.0,2732.8,686.86
+ORD-5181,14-05-2025,Standard,Consumer,Bengaluru,Office Supplies,Binders,8,0.2,297.22,43.58
+ORD-5182,27-01-2024,Second Class,Consumer,Delhi,Office Supplies,Paper,7,0.2,389.79,32.38
+ORD-5183,09-11-2025,Standard,Home Office,Delhi,Technology,Phones,9,0.0,3608.0,1076.16
+ORD-5184,05-09-2025,Standard,Home Office,Delhi,Technology,Phones,5,0.2,2531.97,212.94
+ORD-5185,01-02-2025,Standard,Home Office,Mumbai,Office Supplies,Paper,11,0.3,644.7,23.67
+ORD-5186,23-11-2024,Second Class,Corporate,Hyderabad,Office Supplies,Pens,7,0.1,255.05,58.81
+ORD-5187,17-06-2025,Standard,Home Office,Delhi,Furniture,Tables,6,0.1,2049.82,356.88
+ORD-5188,18-01-2025,First Class,Home Office,Delhi,Office Supplies,Binders,10,0.0,550.13,155.12
+ORD-5189,30-11-2024,Standard,Corporate,Bengaluru,Furniture,Tables,11,0.0,3922.73,875.5
+ORD-5190,13-08-2024,Standard,Consumer,Kolkata,Office Supplies,Paper,3,0.2,194.42,21.82
+ORD-5191,08-11-2024,Standard,Consumer,Delhi,Technology,Accessories,3,0.2,1753.52,235.41
+ORD-5192,09-06-2025,Standard,Corporate,Bengaluru,Office Supplies,Pens,6,0.0,230.36,59.38
+ORD-5193,08-02-2024,First Class,Corporate,Bengaluru,Office Supplies,Binders,1,0.0,57.9,18.81
+ORD-5194,18-01-2024,Same Day,Corporate,Mumbai,Office Supplies,Paper,8,0.0,376.91,74.28
+ORD-5195,19-05-2025,First Class,Corporate,Chennai,Furniture,Chairs,8,0.1,3333.19,386.47
+ORD-5196,17-09-2024,Standard,Corporate,Kolkata,Office Supplies,Pens,1,0.0,36.4,8.17
+ORD-5197,16-07-2025,First Class,Corporate,Chennai,Office Supplies,Pens,3,0.4,163.7,
+ORD-5198,22-01-2024,Standard,Corporate,Bengaluru,Furniture,Shelves,11,0.2,3860.59,388.93
+ORD-5199,27-09-2025,Standard,Corporate,Hyderabad,Technology,Laptops,2,0.3,1322.44,9.05
+ORD-5200,27-03-2024,Second Class,Consumer,Kolkata,Office Supplies,Binders,6,0.1,348.3,65.24
+ORD-5201,18-10-2024,Standard,Corporate,Delhi,Office Supplies,Pens,8,0.2,313.15,40.38
+ORD-5202,08-11-2025,Standard,Corporate,,Technology,Laptops,3,0.4,2057.59,-203.46
+ORD-5203,16-03-2024,First Class,Corporate,Chennai,Office Supplies,Pens,4,0.0,195.87,44.94
+ORD-5204,05-04-2025,Standard,Consumer,Kolkata,Technology,Phones,9,0.1,5134.04,720.04
+ORD-5205,24-05-2025,Second Class,Consumer,Kolkata,Furniture,Tables,5,0.0,2340.28,853.05
+ORD-5206,26-10-2024,Standard,Corporate,Bengaluru,Office Supplies,Paper,9,0.2,422.18,2.5
+ORD-5207,25-02-2024,Standard,Consumer,Mumbai,Furniture,Shelves,1,0.0,409.99,111.91
+ORD-5208,01-01-2025,Standard,Corporate,Delhi,Technology,Phones,7,0.2,4436.88,702.43
+ORD-5209,30-10-2024,Standard,Consumer,Kolkata,Furniture,Tables,4,0.0,1688.99,505.57
+ORD-5210,02-09-2025,Standard,Corporate,Mumbai,Technology,Laptops,11,0.2,5266.27,351.88
+ORD-5211,22-04-2025,Standard,Consumer,Kolkata,Technology,Accessories,5,0.2,2585.45,258.77
+ORD-5212,28-08-2024,Standard,Home Office,Chennai,Technology,Laptops,1,0.3,341.94,15.24
+ORD-5213,10-02-2024,Standard,Consumer,Delhi,Technology,Phones,10,0.3,5156.26,300.74
+ORD-5214,17-02-2025,Standard,Consumer,Chennai,Technology,Accessories,6,0.1,3892.24,599.51
+ORD-5215,14-07-2024,Same Day,Corporate,Delhi,Furniture,Tables,1,0.2,236.78,30.88
+ORD-5216,23-04-2025,First Class,Corporate,Mumbai,Technology,Laptops,9,0.0,5444.16,1579.35
+ORD-5217,27-08-2025,Second Class,Consumer,Kolkata,Office Supplies,Binders,7,0.0,457.98,148.47
+ORD-5218,05-09-2024,Standard,Consumer,Mumbai,Office Supplies,Pens,11,0.2,344.43,53.6
+ORD-5219,24-09-2025,Second Class,Corporate,Mumbai,Technology,Phones,8,0.3,5692.41,-21.25
+ORD-5220,29-12-2024,Second Class,Consumer,Bengaluru,Office Supplies,Pens,8,0.2,408.91,17.18
+ORD-5221,06-01-2025,Standard,Consumer,Delhi,Furniture,Tables,3,0.1,850.17,174.99
+ORD-5222,19-06-2025,Standard,Corporate,Delhi,Technology,Phones,7,0.1,2254.95,
+ORD-5223,06-07-2025,Standard,Consumer,Delhi,Technology,Accessories,2,0.2,1272.48,
+ORD-5224,28-09-2025,Standard,Consumer,Chennai,Office Supplies,Binders,5,0.1,249.09,49.62
+ORD-5225,30-11-2025,Standard,Home Office,Delhi,Furniture,Shelves,5,0.0,1969.75,740.71
+ORD-5226,15-04-2024,First Class,Consumer,Chennai,Office Supplies,Paper,7,0.3,248.69,-7.86
+ORD-5227,15-10-2024,Standard,Home Office,Chennai,Technology,Accessories,3,0.0,1536.1,485.59
+ORD-5228,15-10-2025,Second Class,Home Office,Chennai,Office Supplies,Paper,7,0.3,369.89,-4.74
+ORD-5229,03-08-2024,First Class,Consumer,Bengaluru,Office Supplies,Pens,4,0.2,244.71,24.96
+ORD-5230,04-01-2024,Second Class,Home Office,Chennai,Office Supplies,Pens,10,0.2,510.32,52.86
+ORD-5231,07-02-2025,Standard,Consumer,Mumbai,Technology,Accessories,11,0.2,6376.66,1024.0
+ORD-5232,11-06-2025,Standard,Corporate,Mumbai,Furniture,Tables,10,0.4,2944.41,-345.79
+ORD-5233,04-06-2025,First Class,Consumer,Delhi,Furniture,Shelves,3,0.4,716.31,-72.64
+ORD-5234,21-07-2025,Standard,Consumer,Bengaluru,Office Supplies,Paper,9,0.1,656.21,82.87
+ORD-5235,26-03-2025,Standard,Home Office,Delhi,Technology,Accessories,11,0.0,7429.02,2224.9
+ORD-5236,05-04-2024,Second Class,Consumer,Chennai,Technology,Phones,11,0.2,5357.87,
+ORD-5237,15-08-2025,First Class,Home Office,Kolkata,Office Supplies,Pens,10,0.4,754.27,-47.61
+ORD-5238,20-10-2024,First Class,Consumer,Kolkata,Furniture,Tables,1,0.1,393.25,57.84
+ORD-5239,16-08-2025,Second Class,Corporate,Delhi,Furniture,Chairs,2,0.0,815.91,216.73
+ORD-5240,24-07-2025,Second Class,Consumer,Kolkata,Office Supplies,Binders,9,0.0,471.14,
+ORD-5241,10-11-2025,Standard,Corporate,Mumbai,Furniture,Tables,4,0.1,1369.79,
+ORD-5242,10-01-2024,Standard,Home Office,Bengaluru,Technology,Phones,6,0.2,2507.74,313.53
+ORD-5243,29-08-2025,Second Class,Corporate,Kolkata,Furniture,Chairs,6,0.3,1763.39,54.9
+ORD-5244,15-03-2025,Standard,Consumer,Chennai,Technology,Accessories,9,0.0,4229.81,1124.59
+ORD-5245,05-12-2024,Second Class,Consumer,Chennai,Technology,Accessories,9,0.1,4354.02,555.62
+ORD-5246,09-07-2025,Standard,Consumer,Mumbai,Office Supplies,Paper,4,0.1,139.2,31.93
+ORD-5247,28-10-2025,Standard,Corporate,Kolkata,Office Supplies,Binders,9,0.0,476.13,136.57
+ORD-5248,25-12-2024,Same Day,Consumer,Bengaluru,Office Supplies,Pens,6,0.0,257.72,82.3
+ORD-5249,02-03-2024,Standard,Home Office,Delhi,Office Supplies,Pens,7,0.1,357.78,39.17
+ORD-5250,23-05-2025,Standard,Home Office,Kolkata,Furniture,Tables,10,0.1,4562.72,564.94
+ORD-5251,10-06-2024,Standard,Home Office,Bengaluru,Office Supplies,Pens,4,0.3,209.95,-15.9
+ORD-5252,07-06-2024,Same Day,Consumer,Kolkata,Office Supplies,Binders,1,0.0,54.33,
+ORD-5253,15-05-2024,Standard,Consumer,Kolkata,Office Supplies,Paper,8,0.3,415.36,21.46
+ORD-5254,18-05-2024,Second Class,Home Office,Hyderabad,Office Supplies,Binders,4,0.0,153.41,46.43
+ORD-5255,28-09-2025,First Class,Corporate,Chennai,Office Supplies,Paper,3,0.1,154.74,29.19
+ORD-5256,11-09-2024,Standard,Consumer,Kolkata,Technology,Accessories,6,0.2,3562.39,374.94
+ORD-5257,15-03-2024,Standard,Consumer,Mumbai,Office Supplies,Paper,10,0.0,629.67,195.47
+ORD-5258,05-05-2024,Standard,Consumer,Chennai,Furniture,Shelves,10,0.3,2353.65,-4.91
+ORD-5259,03-10-2024,Standard,Corporate,Mumbai,Technology,Laptops,9,0.4,2571.05,-164.95
+ORD-5260,30-08-2024,Second Class,Corporate,Bengaluru,Office Supplies,Pens,3,0.4,203.93,-15.17
+ORD-5261,05-08-2024,Standard,Consumer,Bengaluru,Office Supplies,Binders,11,0.0,696.41,
+ORD-5262,25-10-2025,First Class,Home Office,Delhi,Technology,Phones,10,0.1,5855.68,1022.44
+ORD-5263,29-08-2025,Second Class,Corporate,Bengaluru,Furniture,Tables,1,0.2,473.57,73.1
+ORD-5264,05-02-2025,Standard,Corporate,Mumbai,Office Supplies,Binders,3,0.3,170.07,-0.99
+ORD-5265,21-11-2025,Standard,Consumer,Chennai,Furniture,Tables,2,0.0,1028.86,282.19
+ORD-5266,26-08-2024,Standard,Consumer,Bengaluru,Technology,Phones,4,0.0,1470.66,376.09
+ORD-5267,06-04-2024,Same Day,Consumer,Hyderabad,Furniture,Chairs,8,0.2,2386.08,192.35
+ORD-5268,09-07-2024,Same Day,Home Office,Bengaluru,Furniture,Chairs,7,0.0,2579.88,838.36
+ORD-5269,03-03-2024,Standard,Consumer,Bengaluru,Office Supplies,Binders,2,0.0,71.34,19.21
+ORD-5270,28-10-2025,Second Class,Consumer,Kolkata,Office Supplies,Paper,8,0.0,542.1,129.63
+ORD-5271,02-06-2024,Second Class,Consumer,Delhi,Technology,Laptops,7,0.1,2536.22,166.24
+ORD-5272,07-11-2024,Standard,Home Office,Chennai,Office Supplies,Paper,10,0.1,595.44,99.49
+ORD-5273,21-05-2024,Standard,Corporate,Mumbai,Office Supplies,Binders,4,0.2,237.24,5.06
+ORD-5274,17-11-2025,Second Class,Consumer,Mumbai,Technology,Accessories,10,0.2,5103.44,138.05
+ORD-5275,20-04-2024,Same Day,Consumer,Bengaluru,Technology,Laptops,8,0.0,4895.92,1526.58
+ORD-5276,26-12-2024,Same Day,Consumer,Mumbai,Technology,Accessories,3,0.3,1606.65,61.61
+ORD-5277,27-10-2025,Standard,Consumer,Bengaluru,Office Supplies,Pens,4,0.3,278.69,-18.59
+ORD-5278,30-12-2024,Standard,Home Office,Mumbai,Office Supplies,Pens,9,0.3,288.51,12.71
+ORD-5279,21-09-2025,Standard,Home Office,Delhi,Technology,Phones,8,0.2,2943.44,348.43
+ORD-5280,19-09-2025,Standard,Consumer,Mumbai,Furniture,Shelves,7,0.0,3114.02,774.32
+ORD-5281,21-06-2025,Same Day,Corporate,Hyderabad,Technology,Phones,5,0.0,3497.84,1082.15
+ORD-5282,03-06-2025,Standard,Consumer,Delhi,Furniture,Chairs,5,0.3,2021.03,-111.29
+ORD-5283,07-02-2025,First Class,Consumer,Delhi,Office Supplies,Pens,7,0.1,491.23,69.67
+ORD-5284,10-02-2025,Standard,Consumer,Kolkata,Technology,Laptops,9,0.1,2871.67,380.24
+ORD-5285,04-08-2025,Same Day,Consumer,Chennai,Technology,Laptops,3,0.2,2066.11,114.75
+ORD-5286,25-10-2024,Standard,Corporate,Mumbai,Furniture,Tables,10,0.2,4402.68,595.01
+ORD-5287,24-10-2025,First Class,Consumer,Mumbai,Furniture,Chairs,3,0.2,1274.03,59.44
+ORD-5288,06-09-2025,Standard,Corporate,Delhi,Office Supplies,Paper,6,0.1,321.7,46.31
+ORD-5289,19-09-2024,Second Class,Home Office,Mumbai,Furniture,Chairs,4,0.1,1552.99,235.95
+ORD-5290,15-10-2024,Standard,Corporate,Chennai,Technology,Laptops,11,0.2,4125.36,444.79
+ORD-5291,15-05-2025,Standard,Consumer,Chennai,Furniture,Chairs,2,0.0,825.99,220.05
+ORD-5292,07-10-2025,Standard,Consumer,Mumbai,Office Supplies,Pens,2,0.0,132.69,41.73
+ORD-5293,08-03-2024,First Class,Corporate,Hyderabad,Office Supplies,Binders,8,0.3,382.0,-7.05
+ORD-5294,18-02-2024,First Class,Corporate,Mumbai,Technology,Phones,2,0.2,692.44,33.53
+ORD-5295,22-06-2024,Second Class,Corporate,Mumbai,Office Supplies,Pens,11,0.2,319.79,25.53
+ORD-5296,27-10-2024,Standard,Consumer,Bengaluru,Furniture,Chairs,9,0.0,2304.66,648.52
+ORD-5297,23-04-2024,Standard,Consumer,Delhi,Office Supplies,Binders,10,0.0,597.53,144.98
+ORD-5298,29-12-2024,First Class,Home Office,Mumbai,Technology,Laptops,4,0.3,1493.94,31.31
+ORD-5299,13-01-2025,Second Class,Corporate,Mumbai,Office Supplies,Binders,9,0.3,310.24,25.58
+ORD-5300,27-10-2025,Second Class,Consumer,Mumbai,Technology,Accessories,7,0.0,3011.14,772.27
+ORD-5301,06-06-2025,First Class,Corporate,Chennai,Furniture,Tables,5,0.1,1863.07,356.69
+ORD-5302,24-06-2024,Standard,Consumer,Bengaluru,Office Supplies,Binders,6,0.0,310.16,103.51
+ORD-5303,04-07-2025,Second Class,Corporate,Delhi,Furniture,Chairs,1,0.0,482.4,122.38
+ORD-5304,18-07-2025,Second Class,Corporate,Chennai,Technology,Accessories,2,0.2,1338.6,87.92
+ORD-5305,20-04-2025,Second Class,Corporate,Delhi,Technology,Accessories,2,0.0,1389.62,327.64
+ORD-5306,18-04-2025,Standard,Consumer,Kolkata,Technology,Phones,9,0.2,5941.73,685.74
+ORD-5307,05-08-2024,Second Class,Home Office,Bengaluru,Technology,Phones,3,0.3,1321.86,39.7
+ORD-5308,16-05-2025,First Class,Home Office,Chennai,Technology,Phones,9,0.0,3274.98,895.62
+ORD-5309,04-04-2024,Second Class,Home Office,Bengaluru,Technology,Phones,8,0.2,4767.89,481.86
+ORD-5310,16-03-2025,Standard,Corporate,Delhi,Furniture,Chairs,2,0.0,558.2,184.36
+ORD-5311,06-10-2025,First Class,Consumer,Kolkata,Furniture,Shelves,4,0.0,1680.23,
+ORD-5312,11-11-2025,Standard,Home Office,Kolkata,Office Supplies,Paper,3,0.0,141.45,31.57
+ORD-5313,27-07-2024,Standard,Corporate,Chennai,Technology,Accessories,2,0.1,1146.31,
+ORD-5314,20-08-2024,First Class,Corporate,Mumbai,Technology,Accessories,9,0.3,3159.78,42.24
+ORD-5315,09-03-2025,Standard,Corporate,Hyderabad,Furniture,Shelves,5,0.2,1665.06,212.99
+ORD-5316,05-10-2024,Standard,Consumer,Chennai,Office Supplies,Pens,11,0.0,429.59,116.05
+ORD-5317,26-05-2025,First Class,Home Office,Bengaluru,Technology,Phones,10,0.0,6594.3,1669.83
+ORD-5318,22-05-2024,Second Class,Corporate,,Furniture,Shelves,10,0.4,3485.22,-346.15
+ORD-5319,28-04-2024,Standard,Consumer,Chennai,Office Supplies,Pens,9,0.1,469.82,55.37
+ORD-5320,05-02-2024,Standard,Consumer,Bengaluru,Furniture,Chairs,6,0.1,1555.21,292.25
+ORD-5321,24-11-2024,First Class,Consumer,Hyderabad,Office Supplies,Paper,5,0.0,190.14,48.49
+ORD-5322,29-05-2024,First Class,Consumer,Delhi,Office Supplies,Paper,5,0.2,307.67,36.16
+ORD-5323,28-07-2024,Standard,Home Office,Chennai,Furniture,Chairs,7,0.1,2771.35,409.58
+ORD-5324,02-10-2025,Standard,Consumer,Mumbai,Office Supplies,Pens,5,0.1,340.37,58.33
+ORD-5325,24-07-2025,Second Class,Consumer,,Technology,Phones,10,0.0,7301.92,
+ORD-5326,11-08-2025,Standard,Home Office,Hyderabad,Technology,Accessories,2,0.2,1101.39,61.79
+ORD-5327,19-02-2025,Standard,Consumer,Bengaluru,Furniture,Tables,5,0.0,1311.97,402.37
+ORD-5328,19-03-2024,Standard,Consumer,Bengaluru,Office Supplies,Binders,6,0.0,303.35,78.89
+ORD-5329,06-06-2025,First Class,Corporate,Bengaluru,Office Supplies,Binders,4,0.1,182.72,37.71
+ORD-5330,26-02-2025,Second Class,Consumer,Delhi,Technology,Laptops,3,0.2,1502.74,80.91
+ORD-5331,28-09-2025,Standard,Corporate,Hyderabad,Office Supplies,Pens,7,0.0,387.68,109.5
+ORD-5332,01-12-2024,First Class,Home Office,Bengaluru,Furniture,Tables,2,0.0,720.74,152.07
+ORD-5333,01-05-2024,Second Class,Corporate,Mumbai,Technology,Accessories,9,0.0,5314.17,
+ORD-5334,20-02-2025,Standard,Consumer,Kolkata,Office Supplies,Binders,5,0.1,330.78,55.7
+ORD-5335,15-11-2024,Standard,Consumer,Mumbai,Office Supplies,Binders,9,0.2,428.96,52.23
+ORD-5336,06-04-2025,Standard,Corporate,Bengaluru,Technology,Accessories,1,0.0,630.44,180.07
+ORD-5337,20-09-2024,Standard,Home Office,Chennai,Office Supplies,Paper,9,0.1,580.4,105.28
+ORD-5338,02-08-2024,Standard,Corporate,Delhi,Technology,Laptops,6,0.1,3352.8,743.89
+ORD-5339,28-03-2024,Standard,Corporate,Hyderabad,Technology,Accessories,10,0.0,4533.83,1296.67
+ORD-5340,03-11-2025,First Class,Corporate,Bengaluru,Furniture,Chairs,8,0.1,4077.41,855.59
+ORD-5341,12-06-2025,Second Class,Consumer,Kolkata,Office Supplies,Pens,9,0.0,493.28,152.4
+ORD-5342,22-11-2024,Standard,Corporate,Bengaluru,Technology,Phones,8,0.0,2621.28,722.54
+ORD-5343,13-06-2024,Same Day,Consumer,Chennai,Office Supplies,Paper,2,0.4,78.73,-7.36
+ORD-5344,15-03-2025,Second Class,Consumer,Chennai,Office Supplies,Paper,11,0.0,662.0,192.87
+ORD-5345,15-10-2024,Same Day,Home Office,Kolkata,Technology,Laptops,5,0.0,2130.26,557.26
+ORD-5346,20-03-2025,First Class,Consumer,Kolkata,Office Supplies,Pens,10,0.1,502.38,102.35
+ORD-5347,04-03-2024,Second Class,Corporate,,Furniture,Shelves,6,0.1,1703.27,396.03
+ORD-5348,08-05-2024,Second Class,Corporate,Chennai,Office Supplies,Binders,7,0.0,250.31,78.19
+ORD-5349,29-05-2025,Second Class,Consumer,Chennai,Office Supplies,Binders,2,0.3,74.09,-0.52
+ORD-5350,13-02-2024,Second Class,Home Office,Hyderabad,Office Supplies,Pens,10,0.0,292.85,66.44
+ORD-5351,19-04-2025,First Class,Consumer,Kolkata,Office Supplies,Pens,9,0.1,554.32,103.08
+ORD-5352,15-10-2024,Standard,Home Office,Delhi,Technology,Phones,5,0.3,2026.46,6.41
+ORD-5353,03-01-2024,Standard,Consumer,Hyderabad,Office Supplies,Binders,5,0.4,217.33,-8.18
+ORD-5354,18-06-2025,Standard,Corporate,Hyderabad,Furniture,Tables,9,0.3,4471.5,-31.84
+ORD-5355,04-05-2025,First Class,Home Office,Kolkata,Office Supplies,Paper,2,0.1,119.85,21.55
+ORD-5356,24-07-2025,First Class,Home Office,Bengaluru,Office Supplies,Pens,4,0.2,279.54,35.65
+ORD-5357,18-09-2025,Standard,Consumer,Hyderabad,Office Supplies,Binders,2,0.2,138.05,10.92
+ORD-5358,25-05-2025,Standard,Consumer,Hyderabad,Technology,Laptops,6,0.0,4183.93,1137.1
+ORD-5359,11-08-2025,Standard,Corporate,Bengaluru,Furniture,Tables,5,0.4,1226.77,
+ORD-5360,20-03-2024,Same Day,Corporate,Delhi,Office Supplies,Paper,11,0.0,464.13,156.7
+ORD-5361,04-10-2025,Second Class,Consumer,Chennai,Office Supplies,Pens,10,0.2,779.95,96.14
+ORD-5362,01-10-2025,Same Day,Consumer,Mumbai,Furniture,Tables,7,0.0,2598.11,750.45
+ORD-5363,30-04-2025,Second Class,Home Office,Chennai,Office Supplies,Paper,9,0.0,664.19,159.03
+ORD-5364,15-07-2025,Standard,Corporate,Hyderabad,Furniture,Tables,6,0.0,1669.29,501.47
+ORD-5365,02-06-2025,Second Class,Consumer,Kolkata,Furniture,Chairs,5,0.3,1187.73,12.39
+ORD-5366,06-09-2025,First Class,Corporate,Hyderabad,Office Supplies,Pens,9,0.0,673.19,193.16
+ORD-5367,14-09-2025,First Class,Consumer,Mumbai,Furniture,Tables,4,0.3,1411.5,-17.77
+ORD-5368,01-01-2025,Standard,Home Office,Bengaluru,Furniture,Tables,4,0.0,1396.9,387.83
+ORD-5369,25-07-2025,Standard,Consumer,Delhi,Furniture,Chairs,2,0.0,1007.14,272.69
+ORD-5370,02-10-2025,First Class,Consumer,Kolkata,Furniture,Chairs,10,0.0,2963.79,861.59
+ORD-5371,27-07-2024,Standard,Consumer,Mumbai,Technology,Accessories,9,0.4,5656.77,-140.76
+ORD-5372,02-02-2024,First Class,Consumer,,Technology,Accessories,1,0.0,390.36,114.2
+ORD-5373,29-04-2024,Standard,Home Office,Delhi,Office Supplies,Binders,10,0.3,377.23,-21.91
+ORD-5374,22-01-2024,First Class,Consumer,Kolkata,Office Supplies,Binders,3,0.0,107.15,25.65
+ORD-5375,31-10-2024,Standard,Consumer,Delhi,Office Supplies,Paper,10,0.4,515.94,-74.88
+ORD-5376,15-01-2024,Standard,Home Office,Mumbai,Office Supplies,Pens,2,0.2,88.11,5.85
+ORD-5377,30-06-2024,Standard,Consumer,Delhi,Technology,Laptops,2,0.0,1184.27,355.77
+ORD-5378,25-06-2024,Standard,Corporate,Kolkata,Technology,Laptops,3,0.1,867.75,177.11
+ORD-5379,09-05-2025,Standard,Home Office,Delhi,Technology,Phones,11,0.0,3554.56,903.5
+ORD-5380,22-06-2024,Same Day,Home Office,Hyderabad,Furniture,Chairs,11,0.1,2559.04,508.56
+ORD-5381,26-10-2025,Same Day,Consumer,Chennai,Office Supplies,Pens,8,0.0,501.37,124.28
+ORD-5382,11-05-2024,Standard,Consumer,Kolkata,Furniture,Chairs,1,0.2,388.0,16.06
+ORD-5383,11-11-2025,First Class,Consumer,Delhi,Furniture,Tables,7,0.1,2667.38,
+ORD-5384,31-01-2025,Standard,Corporate,Delhi,Office Supplies,Paper,4,0.0,229.63,55.98
+ORD-5385,19-06-2024,First Class,Consumer,Mumbai,Technology,Accessories,9,0.0,4516.08,1511.91
+ORD-5386,28-01-2024,Standard,Consumer,Bengaluru,Technology,Phones,7,0.3,1829.54,-83.16
+ORD-5387,02-08-2024,Second Class,Consumer,Hyderabad,Office Supplies,Pens,10,0.0,391.4,128.26
+ORD-5388,17-02-2025,Standard,Consumer,Kolkata,Office Supplies,Paper,8,0.0,592.23,
+ORD-5389,17-03-2024,Standard,Corporate,Bengaluru,Technology,Laptops,4,0.0,1499.27,405.97
+ORD-5390,26-04-2024,Standard,Consumer,Hyderabad,Office Supplies,Binders,9,0.0,576.8,159.24
+ORD-5391,21-03-2024,Standard,Consumer,Hyderabad,Technology,Laptops,3,0.1,1294.61,211.75
+ORD-5392,19-04-2025,Standard,Consumer,Mumbai,Furniture,Chairs,5,0.1,1403.65,262.53
+ORD-5393,02-03-2024,Standard,Consumer,Hyderabad,Office Supplies,Binders,3,0.0,83.35,25.36
+ORD-5394,15-01-2024,Standard,Consumer,Mumbai,Technology,Laptops,3,0.0,980.72,273.0
+ORD-5395,15-11-2024,Standard,Consumer,Delhi,Furniture,Tables,5,0.2,1461.04,201.32
+ORD-5396,05-08-2024,Second Class,Corporate,Kolkata,Office Supplies,Pens,10,0.0,467.78,152.19
+ORD-5397,03-02-2025,First Class,Consumer,Bengaluru,Office Supplies,Binders,5,0.0,252.25,73.58
+ORD-5398,18-10-2025,Same Day,Corporate,Hyderabad,Technology,Phones,2,0.1,1117.41,224.63
+ORD-5399,23-08-2025,Second Class,Consumer,Hyderabad,Office Supplies,Paper,9,0.0,498.44,137.32
+ORD-5400,11-01-2025,Standard,Consumer,Chennai,Technology,Phones,1,0.2,305.32,34.13
+ORD-5401,26-03-2025,Standard,Consumer,Kolkata,Office Supplies,Binders,7,0.0,305.59,71.35
+ORD-5402,22-07-2025,Standard,Home Office,Mumbai,Technology,Accessories,3,0.0,2145.06,630.93
+ORD-5403,02-11-2024,Standard,Consumer,Delhi,Technology,Phones,10,0.1,2953.55,579.3
+ORD-5404,05-04-2025,Standard,Consumer,Bengaluru,Technology,Laptops,6,0.0,3580.4,871.89
+ORD-5405,31-05-2024,Standard,Home Office,Delhi,Office Supplies,Binders,5,0.2,234.94,43.19
+ORD-5406,03-03-2025,Standard,Consumer,,Technology,Laptops,11,0.0,6367.89,1522.77
+ORD-5407,14-06-2024,Standard,Consumer,Bengaluru,Office Supplies,Pens,6,0.1,250.25,38.35
+ORD-5408,13-05-2024,Standard,Consumer,Delhi,Office Supplies,Paper,9,0.1,383.46,76.32
+ORD-5409,17-06-2025,Standard,Home Office,Delhi,Office Supplies,Binders,5,0.2,280.01,5.76
+ORD-5410,06-02-2025,Standard,Consumer,Hyderabad,Technology,Laptops,7,0.0,4574.36,1126.74
+ORD-5411,20-09-2024,Standard,Home Office,Delhi,Furniture,Shelves,6,0.2,1727.25,63.98
+ORD-5412,28-01-2024,Same Day,Consumer,Chennai,Office Supplies,Paper,6,0.3,182.56,-5.6
+ORD-5413,14-06-2024,Standard,Corporate,Kolkata,Office Supplies,Pens,5,0.0,151.86,41.4
+ORD-5414,15-07-2025,Standard,Corporate,Mumbai,Furniture,Shelves,8,0.0,3884.44,1128.97
+ORD-5415,23-11-2024,Standard,Corporate,Hyderabad,Furniture,Tables,6,0.2,1745.79,247.81
+ORD-5416,03-11-2025,Second Class,Corporate,,Technology,Accessories,7,0.0,2633.24,816.46
+ORD-5417,22-09-2025,Standard,Consumer,Chennai,Technology,Laptops,8,0.0,4594.81,1494.06
+ORD-5418,20-08-2025,Standard,Consumer,Chennai,Office Supplies,Paper,4,0.0,288.33,86.89
+ORD-5419,12-01-2024,Standard,Home Office,Bengaluru,Technology,Accessories,2,0.1,910.78,154.07
+ORD-5420,05-02-2024,Standard,Consumer,Chennai,Technology,Phones,2,0.3,614.78,32.2
+ORD-5421,09-02-2025,First Class,Corporate,Bengaluru,Furniture,Chairs,7,0.3,2277.81,-26.52
+ORD-5422,25-08-2024,Standard,Corporate,Hyderabad,Technology,Accessories,3,0.1,1128.25,
+ORD-5423,12-08-2025,Standard,Home Office,Hyderabad,Technology,Accessories,4,0.1,1289.9,321.06
+ORD-5424,10-08-2024,Standard,Consumer,Hyderabad,Office Supplies,Paper,9,0.4,608.53,-30.85
+ORD-5425,17-04-2024,Second Class,Consumer,Kolkata,Furniture,Shelves,6,0.2,1820.38,194.03
+ORD-5426,19-03-2024,Standard,Home Office,Delhi,Technology,Laptops,7,0.4,2149.53,-112.06
+ORD-5427,29-07-2024,Standard,Corporate,Bengaluru,Office Supplies,Paper,2,0.2,128.26,17.05
+ORD-5428,14-03-2025,First Class,Corporate,Kolkata,Technology,Accessories,9,0.2,6229.73,270.3
+ORD-5429,29-03-2024,Second Class,Corporate,Delhi,Technology,Accessories,7,0.2,3820.58,359.37
+ORD-5430,12-07-2025,Second Class,Corporate,Mumbai,Office Supplies,Pens,1,0.0,44.76,10.33
+ORD-5431,30-07-2024,Standard,Home Office,Kolkata,Office Supplies,Binders,6,0.0,221.44,62.6
+ORD-5432,07-08-2024,Standard,Corporate,Chennai,Office Supplies,Pens,10,0.0,501.93,
+ORD-5433,08-04-2025,Standard,Consumer,Chennai,Technology,Accessories,6,0.3,3220.62,
+ORD-5434,26-08-2025,Standard,Home Office,Hyderabad,Furniture,Tables,5,0.4,2458.23,-151.14
+ORD-5435,31-10-2024,Standard,Consumer,Bengaluru,Technology,Accessories,1,0.1,651.92,101.28
+ORD-5436,11-07-2025,Standard,Home Office,Bengaluru,Technology,Accessories,11,0.0,7599.1,2105.36
+ORD-5437,01-08-2024,Same Day,Consumer,Hyderabad,Technology,Phones,3,0.0,1200.83,275.45
+ORD-5438,31-03-2024,First Class,Corporate,Delhi,Technology,Laptops,7,0.1,3261.15,617.69
+ORD-5439,02-08-2025,Standard,Corporate,Hyderabad,Office Supplies,Pens,5,0.0,196.26,58.81
+ORD-5440,20-06-2025,First Class,Consumer,Bengaluru,Technology,Phones,7,0.0,3668.68,1057.67
+ORD-5441,09-06-2025,Standard,Corporate,Mumbai,Technology,Laptops,2,0.0,675.42,135.53
+ORD-5442,09-09-2025,Standard,Corporate,Chennai,Office Supplies,Binders,9,0.1,352.73,61.51
+ORD-5443,14-12-2024,Same Day,Consumer,Mumbai,Furniture,Tables,2,0.2,480.77,56.78
+ORD-5444,18-05-2024,First Class,Home Office,Mumbai,Furniture,Tables,7,0.0,1870.12,542.31
+ORD-5445,13-02-2025,Standard,Corporate,Kolkata,Technology,Laptops,3,0.0,1254.93,406.7
+ORD-5446,05-02-2025,Second Class,Consumer,Bengaluru,Office Supplies,Pens,8,0.0,490.89,111.13
+ORD-5447,27-09-2024,Standard,Home Office,Hyderabad,Office Supplies,Pens,2,0.1,66.33,13.84
+ORD-5448,23-03-2025,First Class,Consumer,Kolkata,Furniture,Shelves,2,0.1,492.36,79.63
+ORD-5449,03-07-2024,Standard,Consumer,Hyderabad,Office Supplies,Paper,10,0.1,545.98,106.76
+ORD-5450,02-03-2025,Standard,Home Office,Mumbai,Technology,Phones,7,0.3,3955.92,94.73
+ORD-5451,09-07-2025,Standard,Consumer,Mumbai,Technology,Laptops,9,0.0,5464.93,1667.82
+ORD-5452,08-03-2024,Second Class,Home Office,Chennai,Office Supplies,Paper,4,0.0,217.69,55.44
+ORD-5453,13-11-2024,Standard,Consumer,Mumbai,Office Supplies,Binders,9,0.2,519.78,54.64
+ORD-5454,07-04-2025,First Class,Home Office,Chennai,Office Supplies,Binders,1,0.2,56.16,2.87
+ORD-5455,05-02-2024,Standard,Consumer,Mumbai,Office Supplies,Pens,8,0.3,435.77,-21.21
+ORD-5456,18-03-2025,First Class,Corporate,Mumbai,Furniture,Tables,2,0.0,474.57,142.33
+ORD-5457,30-09-2025,First Class,Corporate,Mumbai,Technology,Laptops,8,0.0,3291.15,906.83
+ORD-5458,30-07-2025,Second Class,Consumer,Bengaluru,Office Supplies,Pens,6,0.1,401.54,49.38
+ORD-5459,24-04-2025,Standard,Corporate,Kolkata,Technology,Laptops,7,0.4,2671.03,-310.6
+ORD-5460,16-07-2025,Standard,Corporate,Hyderabad,Technology,Accessories,3,0.1,1601.39,301.79
+ORD-5461,10-09-2024,Standard,Consumer,Hyderabad,Office Supplies,Paper,2,0.1,80.6,20.14
+ORD-5462,17-08-2024,Standard,Home Office,,Office Supplies,Pens,9,0.0,420.13,134.22
+ORD-5463,28-02-2024,Second Class,Home Office,Delhi,Office Supplies,Paper,6,0.4,350.54,-17.67
+ORD-5464,20-05-2025,Standard,Consumer,Kolkata,Furniture,Shelves,2,0.0,823.36,169.86
+ORD-5465,08-08-2024,Standard,Consumer,Hyderabad,Technology,Phones,5,0.1,2196.37,403.68
+ORD-5466,30-08-2025,Standard,Consumer,Hyderabad,Technology,Accessories,1,0.2,433.22,50.58
+ORD-5467,22-11-2024,Second Class,Corporate,Kolkata,Office Supplies,Pens,10,0.2,637.78,72.34
+ORD-5468,17-09-2025,Standard,Corporate,Hyderabad,Office Supplies,Paper,11,0.2,706.19,80.72
+ORD-5469,06-04-2024,Second Class,Consumer,Delhi,Technology,Phones,5,0.0,2080.51,
+ORD-5470,23-04-2024,Second Class,Corporate,Bengaluru,Office Supplies,Binders,4,0.0,244.37,85.03
+ORD-5471,30-08-2024,Standard,Consumer,Hyderabad,Furniture,Chairs,7,0.4,2673.63,-62.29
+ORD-5472,19-01-2024,Second Class,Corporate,Bengaluru,Furniture,Chairs,6,0.1,2510.19,461.67
+ORD-5473,10-12-2024,Standard,Corporate,,Furniture,Tables,9,0.0,3504.17,835.71
+ORD-5474,31-03-2025,Standard,Consumer,Hyderabad,Technology,Accessories,3,0.0,1986.69,714.78
+ORD-5475,08-04-2025,Standard,Corporate,Chennai,Furniture,Tables,5,0.2,1869.47,141.27
+ORD-5476,30-05-2024,Standard,Corporate,Kolkata,Technology,Phones,3,0.2,1565.66,227.83
+ORD-5477,24-04-2024,Standard,Home Office,Kolkata,Office Supplies,Paper,11,0.1,661.14,174.55
+ORD-5478,29-01-2025,Second Class,Consumer,Mumbai,Furniture,Chairs,5,0.0,1178.42,282.75
+ORD-5479,19-03-2025,First Class,Consumer,Mumbai,Office Supplies,Binders,8,0.2,419.36,45.83
+ORD-5480,23-10-2025,First Class,Home Office,Bengaluru,Office Supplies,Paper,9,0.4,563.45,-54.23
+ORD-5481,19-09-2025,Standard,Consumer,Chennai,Furniture,Tables,7,0.1,1721.16,358.43
+ORD-5482,22-09-2024,First Class,Home Office,Chennai,Technology,Phones,1,0.2,575.69,63.6
+ORD-5483,23-04-2024,Standard,Consumer,Hyderabad,Office Supplies,Binders,11,0.3,608.21,51.98
+ORD-5484,25-06-2024,Same Day,Consumer,Mumbai,Furniture,Shelves,10,0.2,4350.49,527.54
+ORD-5485,09-09-2025,Standard,Home Office,Mumbai,Technology,Phones,4,0.1,1906.13,357.04
+ORD-5486,15-11-2024,First Class,Consumer,Kolkata,Technology,Phones,11,0.0,5120.11,1652.18
+ORD-5487,26-11-2025,Second Class,Consumer,Kolkata,Office Supplies,Paper,10,0.2,776.23,67.36
+ORD-5488,05-04-2025,Standard,Consumer,Delhi,Office Supplies,Paper,7,0.2,350.27,29.09
+ORD-5489,20-02-2025,Second Class,Corporate,Hyderabad,Technology,Phones,5,0.4,3135.12,22.51
+ORD-5490,11-03-2024,Same Day,Corporate,Bengaluru,Furniture,Shelves,4,0.0,1157.81,283.46
+ORD-5491,17-02-2025,Standard,Consumer,Mumbai,Furniture,Chairs,3,0.0,921.47,237.84
+ORD-5492,23-09-2024,Second Class,Consumer,Mumbai,Furniture,Shelves,3,0.1,823.62,156.01
+ORD-5493,13-08-2025,Standard,Consumer,Bengaluru,Office Supplies,Paper,2,0.2,86.88,4.81
+ORD-5494,03-04-2024,Second Class,Home Office,Bengaluru,Office Supplies,Binders,3,0.0,132.63,25.64
+ORD-5495,14-05-2024,Standard,Consumer,Delhi,Technology,Laptops,11,0.1,3561.25,818.64
+ORD-5496,08-04-2025,Second Class,Corporate,Chennai,Technology,Laptops,4,0.0,2540.73,625.7
+ORD-5497,21-04-2025,Standard,Home Office,Bengaluru,Furniture,Tables,3,0.4,1494.34,-155.4
+ORD-5498,04-08-2025,Standard,Consumer,Bengaluru,Office Supplies,Paper,10,0.0,380.91,100.09
+ORD-5499,02-01-2025,First Class,Home Office,Bengaluru,Office Supplies,Paper,7,0.0,234.63,55.93
+ORD-5500,20-09-2024,Standard,Consumer,Kolkata,Office Supplies,Pens,1,0.2,30.18,1.65
+ORD-5501,02-08-2024,Same Day,Corporate,Mumbai,Office Supplies,Pens,3,0.0,198.25,56.32
+ORD-5502,17-09-2024,Standard,Consumer,Hyderabad,Technology,Accessories,9,0.1,2767.71,784.79
+ORD-5503,09-04-2025,Standard,Corporate,,Office Supplies,Binders,4,0.0,246.81,75.8
+ORD-5504,12-01-2025,First Class,Corporate,Bengaluru,Technology,Laptops,8,0.0,3289.18,1011.49
+ORD-5505,26-07-2024,Standard,Corporate,Bengaluru,Office Supplies,Pens,7,0.0,260.05,56.54
+ORD-5506,30-05-2024,Standard,Home Office,Bengaluru,Technology,Phones,1,0.0,356.15,98.54
+ORD-5507,12-05-2025,First Class,Consumer,Delhi,Furniture,Tables,2,0.1,837.93,117.57
+ORD-5508,22-06-2024,First Class,Consumer,Mumbai,Office Supplies,Paper,1,0.0,29.69,9.16
+ORD-5509,26-05-2024,Standard,Home Office,Bengaluru,Furniture,Tables,10,0.2,4116.4,364.4
+ORD-5510,18-08-2024,Standard,Corporate,Hyderabad,Technology,Laptops,9,0.3,4376.13,40.14
+ORD-5511,20-08-2025,Standard,Corporate,Kolkata,Furniture,Tables,2,0.1,593.92,109.34
+ORD-5512,16-11-2024,Standard,Corporate,Delhi,Office Supplies,Paper,8,0.0,313.73,79.78
+ORD-5513,20-02-2025,Standard,Consumer,Delhi,Technology,Laptops,2,0.4,1111.87,-159.23
+ORD-5514,27-02-2024,Standard,Consumer,Delhi,Technology,Phones,4,0.0,1898.31,
+ORD-5515,29-08-2024,Standard,Consumer,Kolkata,Technology,Accessories,8,0.0,3166.41,703.97
+ORD-5516,10-06-2025,Standard,Corporate,Bengaluru,Furniture,Tables,10,0.1,3187.02,447.51
+ORD-5517,24-06-2025,Second Class,Home Office,Delhi,Furniture,Shelves,4,0.1,1434.0,252.01
+ORD-5518,09-02-2025,Standard,Corporate,Kolkata,Furniture,Tables,3,0.0,1402.54,349.79
+ORD-5519,05-09-2025,Standard,Home Office,Kolkata,Technology,Phones,1,0.1,546.41,108.25
+ORD-5520,28-07-2024,Standard,Consumer,Hyderabad,Office Supplies,Paper,5,0.1,311.73,71.09
+ORD-5521,25-04-2024,Second Class,Consumer,Hyderabad,Technology,Laptops,7,0.1,3431.11,677.97
+ORD-5522,24-02-2024,Standard,Consumer,Hyderabad,Office Supplies,Binders,2,0.0,96.62,27.59
+ORD-5523,19-05-2024,Standard,Consumer,Mumbai,Office Supplies,Paper,8,0.1,378.14,71.31
+ORD-5524,18-06-2025,Second Class,Consumer,Chennai,Furniture,Chairs,8,0.0,3374.26,1052.64
+ORD-5525,24-09-2025,Standard,Consumer,,Furniture,Shelves,2,0.0,757.09,154.3
+ORD-5526,01-04-2024,First Class,Consumer,Hyderabad,Office Supplies,Binders,1,0.1,55.18,11.16
+ORD-5527,17-12-2024,Standard,Corporate,Mumbai,Technology,Phones,3,0.1,1080.45,162.42
+ORD-5528,03-04-2024,First Class,Corporate,Delhi,Office Supplies,Binders,2,0.1,80.25,11.1
+ORD-5529,14-08-2025,First Class,Home Office,Bengaluru,Technology,Accessories,2,0.2,1366.59,133.7
+ORD-5530,01-04-2024,Second Class,Home Office,Bengaluru,Office Supplies,Binders,9,0.2,385.37,31.66
+ORD-5531,24-03-2025,Standard,Consumer,Hyderabad,Furniture,Shelves,3,0.1,1366.75,288.34
+ORD-5532,26-02-2024,Standard,Home Office,Bengaluru,Office Supplies,Paper,6,0.0,373.19,120.04
+ORD-5533,31-05-2025,Standard,Corporate,Bengaluru,Office Supplies,Paper,9,0.3,525.42,-44.86
+ORD-5534,26-09-2025,Second Class,Corporate,Hyderabad,Technology,Accessories,8,0.0,2911.0,799.79
+ORD-5535,27-05-2025,Second Class,Home Office,Chennai,Office Supplies,Pens,5,0.2,330.65,58.19
+ORD-5536,07-07-2024,First Class,Corporate,Chennai,Furniture,Tables,9,0.1,3303.36,734.48
+ORD-5537,12-08-2025,Standard,Consumer,Kolkata,Furniture,Tables,1,0.0,312.74,104.92
+ORD-5538,02-08-2024,Standard,Consumer,Chennai,Furniture,Tables,7,0.2,2957.17,300.78
+ORD-5539,11-06-2025,Second Class,Consumer,Chennai,Technology,Phones,4,0.2,2030.26,81.67
+ORD-5540,05-08-2025,Second Class,Corporate,Mumbai,Technology,Accessories,3,0.4,1016.01,-129.4
+ORD-5541,05-12-2024,Standard,Corporate,Delhi,Office Supplies,Binders,2,0.3,67.43,2.43
+ORD-5542,09-03-2025,Standard,Corporate,Mumbai,Technology,Accessories,8,0.0,3116.64,984.85
+ORD-5543,21-08-2025,Standard,Consumer,Chennai,Office Supplies,Binders,11,0.1,676.27,107.11
+ORD-5544,11-05-2024,Standard,Consumer,Hyderabad,Office Supplies,Pens,2,0.2,118.97,10.34
+ORD-5545,14-01-2024,Standard,Corporate,Hyderabad,Office Supplies,Pens,4,0.0,122.89,35.41
+ORD-5546,31-10-2024,Standard,Corporate,Chennai,Office Supplies,Pens,3,0.1,94.24,11.09
+ORD-5547,06-05-2024,Standard,Consumer,Chennai,Office Supplies,Paper,6,0.4,312.34,-30.1
+ORD-5548,10-09-2025,Standard,Consumer,Chennai,Technology,Accessories,5,0.0,2462.98,843.25
+ORD-5549,29-08-2025,Standard,Consumer,Mumbai,Office Supplies,Pens,8,0.0,432.17,157.77
+ORD-5550,19-09-2024,Standard,Corporate,Bengaluru,Technology,Accessories,2,0.0,1173.58,320.76
+ORD-5551,04-08-2024,Standard,Corporate,Kolkata,Office Supplies,Pens,6,0.0,393.73,138.16
+ORD-5552,12-05-2025,Second Class,Consumer,Chennai,Office Supplies,Paper,2,0.0,149.92,38.48
+ORD-5553,13-11-2024,Second Class,Home Office,Chennai,Office Supplies,Binders,9,0.1,562.54,87.33
+ORD-5554,08-03-2024,Second Class,Consumer,Hyderabad,Furniture,Shelves,8,0.2,1487.18,12.07
+ORD-5555,08-04-2025,Standard,Consumer,Delhi,Technology,Laptops,10,0.1,3624.79,818.93
+ORD-5556,24-05-2025,Standard,Consumer,Mumbai,Furniture,Chairs,9,0.1,3517.39,607.4
+ORD-5557,19-02-2024,Standard,Home Office,Kolkata,Technology,Laptops,8,0.0,4678.1,1736.71
+ORD-5558,27-06-2025,Standard,Corporate,Mumbai,Technology,Phones,5,0.0,1721.29,500.75
+ORD-5559,08-01-2025,First Class,Corporate,Kolkata,Technology,Laptops,10,0.4,4927.78,-368.6
+ORD-5560,01-08-2025,First Class,Home Office,Bengaluru,Office Supplies,Paper,5,0.0,257.4,52.87
+ORD-5561,18-08-2025,Standard,Consumer,Mumbai,Office Supplies,Binders,3,0.3,156.74,10.61
+ORD-5562,16-04-2025,Second Class,Consumer,Kolkata,Technology,Laptops,3,0.0,1233.51,324.61
+ORD-5563,21-08-2024,Second Class,Consumer,Kolkata,Technology,Accessories,6,0.1,2262.45,410.03
+ORD-5564,16-09-2024,First Class,Corporate,Mumbai,Technology,Phones,6,0.2,2212.86,20.85
+ORD-5565,21-05-2025,Standard,Consumer,Bengaluru,Technology,Laptops,3,0.0,1046.11,329.25
+ORD-5566,14-02-2024,First Class,Consumer,Mumbai,Technology,Laptops,7,0.0,3123.7,990.95
+ORD-5567,10-06-2024,Second Class,Corporate,Mumbai,Office Supplies,Binders,3,0.1,138.02,22.56
+ORD-5568,29-12-2024,Standard,Home Office,Delhi,Furniture,Shelves,11,0.0,4461.33,1255.49
+ORD-5569,21-10-2025,Standard,Home Office,Delhi,Furniture,Shelves,1,0.0,427.66,125.48
+ORD-5570,14-06-2025,Standard,Consumer,Hyderabad,Technology,Accessories,1,0.0,701.85,221.95
+ORD-5571,24-07-2025,Standard,Consumer,Mumbai,Office Supplies,Binders,4,0.0,195.17,55.02
+ORD-5572,13-05-2024,Same Day,Home Office,Kolkata,Technology,Phones,10,0.1,5795.47,1487.3
+ORD-5573,15-07-2024,Second Class,Home Office,Bengaluru,Furniture,Chairs,3,0.0,885.31,237.29
+ORD-5574,05-07-2024,Standard,Consumer,Chennai,Furniture,Tables,11,0.0,4019.49,1018.85
+ORD-5575,08-06-2025,Standard,Home Office,Chennai,Office Supplies,Paper,4,0.1,274.11,46.34
+ORD-5576,10-01-2025,Standard,Corporate,Chennai,Technology,Accessories,4,0.2,1788.32,-6.74
+ORD-5577,27-05-2024,Standard,Consumer,Kolkata,Office Supplies,Binders,2,0.0,91.51,22.46
+ORD-5578,07-06-2025,Standard,Consumer,Mumbai,Furniture,Chairs,8,0.4,3245.3,-136.2
+ORD-5579,22-03-2025,Second Class,Consumer,Delhi,Office Supplies,Pens,10,0.1,368.98,73.19
+ORD-5580,19-09-2025,Standard,Consumer,Mumbai,Furniture,Chairs,10,0.3,3901.53,-97.47
+ORD-5581,26-01-2025,Standard,Corporate,Hyderabad,Furniture,Shelves,2,0.0,473.36,138.11
+ORD-5582,29-03-2024,Standard,Corporate,Hyderabad,Office Supplies,Paper,8,0.0,291.23,57.38
+ORD-5583,13-09-2025,Same Day,Consumer,Hyderabad,Office Supplies,Binders,5,0.0,312.82,83.34
+ORD-5584,08-05-2024,Standard,Corporate,Hyderabad,Technology,Laptops,4,0.3,2440.57,70.28
+ORD-5585,08-02-2024,Standard,Corporate,Hyderabad,Technology,Laptops,9,0.1,5373.96,
+ORD-5586,13-07-2025,Second Class,Corporate,Hyderabad,Office Supplies,Paper,7,0.2,315.6,21.09
+ORD-5587,11-11-2024,Standard,Corporate,,Technology,Phones,10,0.2,3416.91,458.99
+ORD-5588,27-03-2025,Standard,Consumer,Delhi,Furniture,Tables,10,0.0,3631.79,1280.59
+ORD-5589,31-03-2024,Standard,Corporate,Mumbai,Office Supplies,Pens,10,0.0,445.25,116.1
+ORD-5590,19-05-2025,Standard,Consumer,Delhi,Technology,Laptops,2,0.0,922.59,283.67
+ORD-5591,10-10-2024,Standard,Home Office,Hyderabad,Technology,Phones,7,0.1,4003.08,502.51
+ORD-5592,28-11-2025,Standard,Consumer,Kolkata,Technology,Laptops,6,0.2,3820.51,73.94
+ORD-5593,21-03-2025,Standard,Home Office,Kolkata,Technology,Accessories,2,0.0,1049.29,317.25
+ORD-5594,19-10-2025,Same Day,Corporate,Chennai,Furniture,Tables,1,0.3,421.69,4.04
+ORD-5595,08-07-2025,Standard,Consumer,Mumbai,Office Supplies,Pens,3,0.1,177.93,34.85
+ORD-5596,13-08-2025,Standard,Corporate,Chennai,Furniture,Shelves,10,0.0,4288.94,1091.74
+ORD-5597,02-03-2024,Standard,Consumer,Delhi,Technology,Accessories,8,0.2,4625.91,398.42
+ORD-5598,27-06-2025,Standard,Corporate,Chennai,Office Supplies,Paper,9,0.0,677.41,
+ORD-5599,26-02-2025,Standard,Corporate,Hyderabad,Office Supplies,Binders,10,0.2,734.96,122.46
+ORD-5600,03-10-2024,Standard,Corporate,Hyderabad,Office Supplies,Pens,1,0.1,64.78,11.61
+ORD-5601,06-08-2024,Standard,Consumer,Kolkata,Technology,Laptops,5,0.1,1569.51,191.28
+ORD-5602,24-03-2025,Standard,Corporate,Bengaluru,Furniture,Shelves,9,0.0,3092.86,1017.24
+ORD-5603,18-05-2024,Standard,Consumer,Mumbai,Office Supplies,Binders,9,0.0,525.37,158.68
+ORD-5604,09-05-2024,Second Class,Consumer,Hyderabad,Furniture,Shelves,8,0.3,2115.12,74.47
+ORD-5605,03-09-2025,Second Class,Corporate,Mumbai,Office Supplies,Binders,2,0.1,123.22,24.05
+ORD-5606,15-06-2025,Standard,Home Office,Bengaluru,Furniture,Chairs,2,0.1,474.31,133.23
+ORD-5607,17-02-2025,Standard,Consumer,Bengaluru,Furniture,Chairs,5,0.2,1346.42,135.94
+ORD-5608,14-06-2025,Second Class,Home Office,,Technology,Accessories,6,0.3,2844.56,81.12
+ORD-5609,13-08-2024,Standard,Consumer,Delhi,Office Supplies,Binders,4,0.0,129.45,26.38
+ORD-5610,19-05-2025,First Class,Corporate,Bengaluru,Office Supplies,Binders,8,0.4,411.11,-43.26
+ORD-5611,24-05-2024,Standard,Consumer,Kolkata,Office Supplies,Pens,3,0.0,112.34,28.14
+ORD-5612,07-11-2024,Standard,Corporate,Mumbai,Technology,Phones,4,0.1,2454.02,458.3
+ORD-5613,12-04-2024,Standard,Consumer,Kolkata,Office Supplies,Binders,2,0.0,80.29,23.44
+ORD-5614,21-09-2024,Standard,Corporate,Chennai,Office Supplies,Binders,6,0.0,271.77,
+ORD-5615,26-08-2024,First Class,Consumer,Kolkata,Furniture,Tables,9,0.1,3692.89,949.89
+ORD-5616,20-10-2024,Standard,Consumer,Delhi,Furniture,Tables,11,0.1,3890.21,565.31
+ORD-5617,29-11-2024,Second Class,Corporate,Delhi,Office Supplies,Paper,3,0.1,98.7,16.77
+ORD-5618,24-01-2024,First Class,Consumer,,Technology,Laptops,7,0.2,2297.2,246.92
+ORD-5619,27-08-2024,Same Day,Home Office,Delhi,Office Supplies,Binders,1,0.4,53.99,-7.13
+ORD-5620,14-08-2025,Standard,Corporate,Kolkata,Office Supplies,Paper,6,0.0,256.91,77.28
+ORD-5621,30-10-2024,Standard,Home Office,Kolkata,Furniture,Chairs,10,0.0,2706.05,820.69
+ORD-5622,14-01-2025,Standard,Consumer,Hyderabad,Office Supplies,Paper,1,0.1,57.43,10.12
+ORD-5623,13-03-2024,Standard,Corporate,Kolkata,Furniture,Tables,5,0.1,1538.95,406.83
+ORD-5624,28-09-2024,First Class,Consumer,Mumbai,Furniture,Tables,2,0.0,545.77,153.48
+ORD-5625,09-11-2025,Second Class,Consumer,Kolkata,Technology,Laptops,6,0.1,3405.13,678.31
+ORD-5626,18-01-2025,Standard,Consumer,Bengaluru,Office Supplies,Pens,10,0.2,579.7,34.5
+ORD-5627,15-01-2024,Standard,Consumer,Chennai,Furniture,Shelves,6,0.3,1143.03,-67.51
+ORD-5628,20-05-2025,Second Class,Corporate,Delhi,Office Supplies,Binders,9,0.3,403.38,-6.98
+ORD-5629,22-06-2025,Second Class,Consumer,Kolkata,Furniture,Tables,4,0.2,1249.09,106.28
+ORD-5630,24-09-2024,Standard,Consumer,Bengaluru,Office Supplies,Paper,10,0.0,653.18,169.65
+ORD-5631,23-01-2024,Standard,Corporate,Mumbai,Office Supplies,Binders,3,0.3,87.32,3.38
+ORD-5632,04-08-2025,Standard,Consumer,Kolkata,Technology,Laptops,7,0.2,3221.89,7.85
+ORD-5633,25-06-2024,Standard,Consumer,Kolkata,Office Supplies,Paper,4,0.0,146.22,34.01
+ORD-5634,05-10-2025,Standard,Corporate,Mumbai,Office Supplies,Paper,7,0.4,464.38,-72.05
+ORD-5635,11-09-2024,Same Day,Corporate,Bengaluru,Technology,Accessories,3,0.0,1744.36,578.52
+ORD-5636,28-09-2024,Standard,Corporate,Bengaluru,Furniture,Chairs,6,0.2,1297.25,97.73
+ORD-5637,09-07-2025,Second Class,Home Office,Chennai,Technology,Accessories,3,0.2,2012.32,155.65
+ORD-5638,06-04-2024,Standard,Home Office,Bengaluru,Furniture,Shelves,9,0.3,3250.44,-117.48
+ORD-5639,21-01-2024,Standard,Consumer,Chennai,Technology,Laptops,3,0.2,982.65,131.64
+ORD-5640,16-06-2025,Second Class,Home Office,Kolkata,Furniture,Chairs,4,0.4,1963.13,-193.41
+ORD-5641,10-10-2025,Second Class,Corporate,Chennai,Furniture,Chairs,1,0.0,319.74,91.72
+ORD-5642,26-11-2025,First Class,Corporate,Mumbai,Office Supplies,Binders,6,0.0,431.15,84.73
+ORD-5643,31-03-2024,Standard,Consumer,Mumbai,Office Supplies,Pens,1,0.0,30.83,10.02
+ORD-5644,13-04-2024,Standard,Consumer,Bengaluru,Office Supplies,Binders,6,0.1,271.89,55.41
+ORD-5645,25-08-2024,Standard,Corporate,Mumbai,Furniture,Tables,10,0.1,3318.64,697.16
+ORD-5646,13-05-2025,Standard,Consumer,Chennai,Office Supplies,Paper,8,0.0,575.22,188.37
+ORD-5647,30-09-2025,First Class,Corporate,Kolkata,Technology,Accessories,6,0.0,4071.61,1100.38
+ORD-5648,31-07-2025,Standard,Consumer,Bengaluru,Furniture,Shelves,3,0.1,1163.81,211.0
+ORD-5649,19-09-2024,Standard,Corporate,,Office Supplies,Paper,10,0.1,320.83,69.54
+ORD-5650,06-10-2025,Standard,Corporate,Kolkata,Technology,Accessories,1,0.2,505.73,58.2
+ORD-5651,28-06-2024,Standard,Corporate,Kolkata,Office Supplies,Pens,3,0.1,130.8,23.31
+ORD-5652,27-03-2024,Standard,Consumer,Hyderabad,Office Supplies,Paper,1,0.3,65.13,0.64
+ORD-5653,31-10-2024,Standard,Corporate,Chennai,Technology,Phones,4,0.2,2172.59,169.07
+ORD-5654,05-03-2024,Second Class,Consumer,Chennai,Office Supplies,Binders,2,0.1,85.41,18.5
+ORD-5655,20-04-2025,Standard,Corporate,Chennai,Technology,Accessories,2,0.0,901.34,284.31
+ORD-5656,22-11-2025,First Class,Corporate,Kolkata,Office Supplies,Binders,10,0.0,707.89,196.96
+ORD-5657,16-03-2024,Standard,Corporate,Bengaluru,Technology,Accessories,6,0.0,1759.17,621.5
+ORD-5658,22-03-2024,Standard,Corporate,,Technology,Phones,8,0.0,4356.56,942.85
+ORD-5659,04-05-2024,Standard,Consumer,Hyderabad,Office Supplies,Pens,6,0.0,323.09,86.81
+ORD-5660,03-05-2024,First Class,Home Office,Bengaluru,Furniture,Tables,9,0.0,2694.11,933.8
+ORD-5661,09-01-2025,Standard,Home Office,Bengaluru,Technology,Phones,9,0.1,5121.98,876.69
+ORD-5662,06-02-2025,Standard,Home Office,Kolkata,Furniture,Shelves,5,0.0,1614.09,345.32
+ORD-5663,27-10-2025,Standard,Home Office,Kolkata,Technology,Laptops,10,0.3,3855.08,246.65
+ORD-5664,08-11-2024,Standard,Consumer,Bengaluru,Furniture,Shelves,2,0.1,634.79,133.26
+ORD-5665,10-10-2025,Standard,Home Office,Bengaluru,Office Supplies,Pens,11,0.0,405.34,93.31
+ORD-5666,09-06-2025,First Class,Corporate,Mumbai,Office Supplies,Pens,6,0.0,221.42,
+ORD-5667,21-08-2025,First Class,Consumer,Delhi,Technology,Phones,2,0.0,1003.46,237.9
+ORD-5668,13-05-2024,Standard,Corporate,Delhi,Office Supplies,Paper,10,0.0,599.1,
+ORD-5669,14-11-2024,First Class,Home Office,Kolkata,Office Supplies,Pens,8,0.1,311.97,56.77
+ORD-5670,02-10-2025,Standard,Corporate,Hyderabad,Furniture,Chairs,6,0.0,2294.44,593.82
+ORD-5671,09-06-2025,Second Class,Home Office,Bengaluru,Office Supplies,Paper,3,0.0,228.66,53.52
+ORD-5672,01-06-2024,Standard,Consumer,Delhi,Technology,Laptops,7,0.2,3950.27,329.57
+ORD-5673,15-08-2025,Standard,Home Office,Kolkata,Office Supplies,Pens,9,0.1,670.79,99.15
+ORD-5674,22-06-2025,Standard,Home Office,Mumbai,Office Supplies,Pens,5,0.2,315.52,31.71
+ORD-5675,12-04-2024,Standard,Corporate,Delhi,Office Supplies,Paper,2,0.1,100.59,
+ORD-5676,17-02-2024,First Class,Home Office,Delhi,Office Supplies,Binders,2,0.1,97.78,21.31
+ORD-5677,30-06-2024,Standard,Consumer,Hyderabad,Office Supplies,Pens,9,0.0,471.57,122.54
+ORD-5678,27-11-2024,Standard,Consumer,Chennai,Technology,Laptops,7,0.1,3261.77,439.37
+ORD-5679,17-04-2024,Standard,Consumer,Chennai,Office Supplies,Binders,3,0.1,125.4,16.95
+ORD-5680,23-01-2024,Second Class,Corporate,Chennai,Technology,Accessories,6,0.0,2011.14,539.47
+ORD-5681,18-03-2024,Standard,Home Office,Hyderabad,Technology,Phones,2,0.2,565.73,90.35
+ORD-5682,07-08-2024,Standard,Home Office,Chennai,Furniture,Chairs,4,0.0,1174.74,366.67
+ORD-5683,29-09-2024,Standard,Consumer,Kolkata,Office Supplies,Pens,9,0.0,549.64,138.73
+ORD-5684,06-08-2024,Same Day,Corporate,Bengaluru,Office Supplies,Paper,3,0.0,153.77,48.57
+ORD-5685,09-11-2024,Standard,Corporate,Mumbai,Office Supplies,Pens,11,0.2,410.34,21.17
+ORD-5686,18-05-2025,Standard,Consumer,Mumbai,Technology,Phones,8,0.2,5109.16,708.87
+ORD-5687,22-06-2024,Second Class,Home Office,Mumbai,Technology,Accessories,1,0.1,285.53,49.33
+ORD-5688,14-11-2024,Standard,Corporate,Mumbai,Furniture,Shelves,4,0.0,1833.14,566.33
+ORD-5689,25-05-2025,Standard,Consumer,Chennai,Office Supplies,Pens,4,0.1,245.89,52.39
+ORD-5690,09-02-2024,Same Day,Consumer,Hyderabad,Furniture,Chairs,7,0.2,2230.0,194.0
+ORD-5691,19-10-2025,Second Class,Corporate,Chennai,Furniture,Tables,11,0.0,3932.19,1145.29
+ORD-5692,27-11-2025,Standard,Home Office,Bengaluru,Office Supplies,Paper,3,0.2,220.77,12.21
+ORD-5693,22-07-2024,Same Day,Consumer,Bengaluru,Office Supplies,Paper,2,0.2,414.47,5.63
+ORD-5694,14-09-2025,Standard,Corporate,Hyderabad,Technology,Laptops,9,0.0,2932.54,943.01
+ORD-5695,25-06-2024,Standard,Consumer,Mumbai,Technology,Phones,7,0.0,3211.86,1421.13
+ORD-5696,03-10-2025,First Class,Home Office,Chennai,Furniture,Tables,5,0.1,1601.12,
+ORD-5697,07-04-2025,Same Day,Consumer,Delhi,Office Supplies,Paper,8,0.0,397.17,111.87
+ORD-5698,21-06-2024,Second Class,Home Office,Bengaluru,Office Supplies,Paper,6,0.0,298.27,70.84
+ORD-5699,13-02-2024,Standard,Corporate,Mumbai,Technology,Laptops,10,0.1,2715.09,626.16
+ORD-5700,02-10-2024,Standard,Corporate,Mumbai,Furniture,Shelves,11,0.4,5112.55,-758.21
+ORD-5701,05-06-2025,Standard,Corporate,Hyderabad,Furniture,Shelves,4,0.0,1675.97,412.19
+ORD-5702,08-06-2024,Standard,Corporate,Delhi,Office Supplies,Paper,8,0.0,261.04,76.36
+ORD-5703,26-12-2024,Second Class,Consumer,Kolkata,Office Supplies,Pens,6,0.1,371.01,51.86
+ORD-5704,28-03-2024,Standard,Consumer,Delhi,Office Supplies,Pens,9,0.3,430.98,30.14
+ORD-5705,24-10-2024,First Class,Consumer,Bengaluru,Furniture,Shelves,5,0.0,1943.08,625.66
+ORD-5706,24-01-2024,Second Class,Consumer,Bengaluru,Furniture,Chairs,4,0.1,1441.67,238.38
+ORD-5707,21-11-2025,Standard,Consumer,Chennai,Office Supplies,Binders,1,0.0,81.2,20.78
+ORD-5708,18-12-2024,First Class,Corporate,,Office Supplies,Pens,10,0.1,359.65,48.64
+ORD-5709,12-08-2025,Standard,Corporate,Hyderabad,Office Supplies,Binders,6,0.0,472.23,104.82
+ORD-5710,27-03-2024,Second Class,Corporate,Kolkata,Furniture,Chairs,5,0.2,1525.86,176.86
+ORD-5711,27-04-2024,Standard,Corporate,Chennai,Office Supplies,Paper,6,0.0,215.62,65.37
+ORD-5712,03-05-2024,Standard,Home Office,Bengaluru,Furniture,Shelves,11,0.2,3121.42,350.38
+ORD-5713,02-02-2025,Second Class,Home Office,Bengaluru,Office Supplies,Paper,10,0.0,469.41,135.57
+ORD-5714,25-08-2025,Standard,Consumer,Delhi,Technology,Accessories,10,0.0,6952.34,1777.52
+ORD-5715,01-03-2025,Same Day,Corporate,Mumbai,Technology,Laptops,5,0.0,2529.82,740.25
+ORD-5716,04-12-2024,Same Day,Home Office,Hyderabad,Office Supplies,Paper,8,0.0,269.19,58.98
+ORD-5717,21-10-2025,First Class,Consumer,Delhi,Technology,Phones,6,0.0,3785.99,1054.34
+ORD-5718,08-05-2024,Standard,Corporate,Chennai,Office Supplies,Paper,10,0.0,473.65,159.76
+ORD-5719,25-04-2024,Standard,Corporate,Hyderabad,Office Supplies,Binders,9,0.1,531.7,128.27
+ORD-5720,13-04-2025,Standard,Corporate,Hyderabad,Furniture,Tables,6,0.1,1376.44,233.39
+ORD-5721,21-08-2025,Standard,Corporate,Hyderabad,Technology,Phones,6,0.2,4088.88,346.52
+ORD-5722,05-07-2024,Standard,Corporate,Bengaluru,Office Supplies,Binders,9,0.1,574.49,139.87
+ORD-5723,01-07-2024,Second Class,Consumer,Hyderabad,Technology,Laptops,6,0.1,1647.18,428.11
+ORD-5724,03-01-2025,First Class,Home Office,Mumbai,Office Supplies,Binders,2,0.2,102.23,3.89
+ORD-5725,28-06-2025,Standard,Corporate,,Office Supplies,Paper,1,0.3,38.68,-0.35
+ORD-5726,17-07-2024,First Class,Consumer,Hyderabad,Furniture,Shelves,11,0.1,3662.84,
+ORD-5727,30-07-2025,Standard,Corporate,Bengaluru,Technology,Accessories,3,0.0,1054.36,344.86
+ORD-5728,27-12-2024,First Class,Corporate,Chennai,Office Supplies,Binders,9,0.1,612.24,94.61
+ORD-5729,08-05-2025,Same Day,Home Office,Mumbai,Furniture,Chairs,2,0.0,542.64,164.94
+ORD-5730,15-03-2025,Second Class,Corporate,Chennai,Technology,Laptops,2,0.1,1131.92,199.34
+ORD-5731,02-12-2024,Same Day,Corporate,Mumbai,Furniture,Tables,1,0.0,385.22,143.9
+ORD-5732,10-01-2025,Second Class,Consumer,Mumbai,Technology,Laptops,3,0.1,1252.39,257.29
+ORD-5733,27-11-2025,Second Class,Consumer,Bengaluru,Furniture,Chairs,11,0.0,3304.6,
+ORD-5734,03-10-2024,Standard,Consumer,Bengaluru,Office Supplies,Binders,7,0.3,469.1,-2.47
+ORD-5735,23-10-2025,Standard,Corporate,Hyderabad,Office Supplies,Paper,1,0.0,36.48,11.69
+ORD-5736,07-07-2025,Standard,Home Office,Bengaluru,Office Supplies,Binders,9,0.2,402.3,50.47
+ORD-5737,07-05-2024,First Class,Corporate,Bengaluru,Technology,Accessories,11,0.2,4194.43,229.45
+ORD-5738,03-09-2025,Standard,Consumer,Mumbai,Furniture,Chairs,2,0.0,807.82,231.77
+ORD-5739,25-09-2024,Second Class,Consumer,Hyderabad,Furniture,Chairs,7,0.1,2095.39,281.67
+ORD-5740,05-05-2024,Standard,Home Office,Bengaluru,Office Supplies,Paper,11,0.0,359.23,89.03
+ORD-5741,26-06-2024,Second Class,Consumer,Bengaluru,Technology,Accessories,4,0.0,1908.38,431.68
+ORD-5742,05-04-2024,Same Day,Corporate,Kolkata,Furniture,Chairs,4,0.0,1472.13,331.15
+ORD-5743,25-08-2024,Second Class,Home Office,Chennai,Office Supplies,Pens,7,0.0,403.68,101.17
+ORD-5744,20-03-2024,Standard,Home Office,Kolkata,Furniture,Chairs,11,0.2,23673.37,198.98
+ORD-5745,15-01-2025,Second Class,Corporate,Kolkata,Technology,Phones,11,0.0,4540.61,1359.45
+ORD-5746,16-11-2025,Standard,Home Office,Hyderabad,Office Supplies,Pens,9,0.0,318.53,98.81
+ORD-5747,05-11-2025,First Class,Consumer,Bengaluru,Furniture,Chairs,4,0.0,1586.68,426.19
+ORD-5748,21-10-2025,Standard,Home Office,Mumbai,Office Supplies,Paper,6,0.2,381.73,20.33
+ORD-5749,19-06-2024,Standard,Corporate,Delhi,Technology,Laptops,2,0.1,858.51,189.3
+ORD-5750,10-06-2024,First Class,Consumer,Delhi,Technology,Phones,4,0.1,2454.71,262.43
+ORD-5751,19-04-2025,First Class,Home Office,Delhi,Technology,Laptops,11,0.1,4232.91,468.3
+ORD-5752,09-11-2025,First Class,Consumer,Hyderabad,Office Supplies,Binders,2,0.2,145.29,18.51
+ORD-5753,01-08-2025,Standard,Home Office,Delhi,Technology,Accessories,2,0.1,1231.1,264.14
+ORD-5754,25-05-2024,Second Class,Consumer,Kolkata,Office Supplies,Paper,1,0.1,63.04,14.33
+ORD-5755,30-05-2025,First Class,Corporate,Kolkata,Office Supplies,Paper,3,0.0,220.69,59.48
+ORD-5756,20-12-2024,Second Class,Consumer,Kolkata,Office Supplies,Paper,7,0.1,286.27,39.37
+ORD-5757,05-11-2024,Standard,Corporate,Hyderabad,Technology,Accessories,5,0.4,3179.38,-325.1
+ORD-5758,14-12-2024,Standard,Consumer,Delhi,Technology,Laptops,9,0.1,4005.98,845.18
+ORD-5759,16-01-2025,Standard,Home Office,Mumbai,Furniture,Shelves,7,0.1,2791.85,439.49
+ORD-5760,02-10-2025,Standard,Consumer,Delhi,Office Supplies,Binders,10,0.3,780.93,-15.62
+ORD-5761,08-07-2025,Standard,Corporate,Bengaluru,Office Supplies,Pens,4,0.0,239.65,53.25
+ORD-5762,29-01-2024,Standard,Home Office,Delhi,Technology,Accessories,5,0.0,2265.23,524.31
+ORD-5763,17-06-2025,Second Class,Consumer,,Office Supplies,Pens,1,0.2,36.29,4.79
+ORD-5764,08-08-2024,First Class,Corporate,Hyderabad,Office Supplies,Pens,11,0.3,583.33,15.44
+ORD-5765,24-08-2024,Standard,Consumer,Delhi,Office Supplies,Binders,10,0.0,392.74,90.94
+ORD-5766,23-02-2025,Standard,Corporate,Kolkata,Office Supplies,Pens,4,0.0,193.27,
+ORD-5767,19-11-2025,First Class,Home Office,Bengaluru,Office Supplies,Pens,3,0.0,157.67,40.3
+ORD-5768,16-02-2024,First Class,Consumer,Bengaluru,Office Supplies,Binders,11,0.1,695.61,146.24
+ORD-5769,25-12-2024,Same Day,Home Office,Bengaluru,Furniture,Shelves,6,0.0,2305.04,533.09
+ORD-5770,14-06-2024,Standard,Consumer,Delhi,Technology,Laptops,11,0.1,5834.63,1058.62
+ORD-5771,01-10-2025,Standard,Consumer,Mumbai,Office Supplies,Binders,4,0.2,169.21,2.04
+ORD-5772,21-11-2024,Second Class,Home Office,Bengaluru,Technology,Laptops,2,0.0,806.86,183.73
+ORD-5773,21-08-2025,Standard,Consumer,Mumbai,Furniture,Tables,7,0.3,3433.69,86.23
+ORD-5774,08-09-2025,Standard,Consumer,Delhi,Office Supplies,Paper,10,0.0,395.86,124.41
+ORD-5775,11-03-2024,First Class,Consumer,,Office Supplies,Binders,2,0.1,126.25,17.9
+ORD-5776,16-06-2025,Standard,Home Office,Bengaluru,Furniture,Shelves,8,0.0,2775.07,685.83
+ORD-5777,07-07-2025,Standard,Home Office,Kolkata,Office Supplies,Binders,1,0.0,50.75,15.75
+ORD-5778,03-08-2025,Standard,Consumer,Mumbai,Technology,Phones,8,0.1,4242.88,732.07
+ORD-5779,22-11-2025,Second Class,Consumer,Hyderabad,Office Supplies,Pens,10,0.0,556.6,142.75
+ORD-5780,16-06-2025,Standard,Corporate,Chennai,Office Supplies,Paper,10,0.1,539.38,112.77
+ORD-5781,06-08-2025,Second Class,Home Office,Delhi,Furniture,Shelves,7,0.0,2464.24,705.01
+ORD-5782,10-05-2025,Standard,Consumer,Delhi,Furniture,Tables,6,0.0,2533.13,817.92
+ORD-5783,25-07-2024,Standard,Corporate,Bengaluru,Technology,Accessories,2,0.0,750.26,232.68
+ORD-5784,17-08-2025,Standard,Home Office,Mumbai,Office Supplies,Binders,6,0.0,248.27,63.33
+ORD-5785,05-05-2025,Standard,Consumer,Hyderabad,Technology,Phones,11,0.2,5295.56,494.93
+ORD-5786,22-04-2025,First Class,Consumer,Chennai,Technology,Phones,5,0.4,1695.64,-142.72
+ORD-5787,12-11-2025,Standard,Home Office,Chennai,Office Supplies,Paper,4,0.0,222.67,49.83
+ORD-5788,29-05-2025,Second Class,Consumer,Kolkata,Office Supplies,Pens,10,0.3,546.45,-16.86
+ORD-5789,25-08-2024,First Class,Consumer,Delhi,Office Supplies,Pens,6,0.1,364.94,82.95
+ORD-5790,30-07-2024,Standard,Home Office,Hyderabad,Office Supplies,Binders,10,0.0,337.09,72.31
+ORD-5791,17-08-2024,Standard,Consumer,Delhi,Technology,Accessories,1,0.0,423.01,134.61
+ORD-5792,27-04-2024,Standard,Corporate,Delhi,Technology,Laptops,2,0.3,1079.67,21.3
+ORD-5793,26-02-2024,Standard,Consumer,Chennai,Furniture,Chairs,8,0.0,2138.7,583.21
+ORD-5794,13-06-2025,First Class,Corporate,Kolkata,Technology,Phones,9,0.0,5882.16,1764.01
+ORD-5795,02-07-2025,Standard,Consumer,Delhi,Furniture,Shelves,11,0.2,4785.33,561.83
+ORD-5796,26-04-2024,Second Class,Corporate,Chennai,Office Supplies,Pens,4,0.2,119.63,17.57
+ORD-5797,02-10-2024,Standard,Consumer,Kolkata,Office Supplies,Pens,3,0.3,137.01,-1.07
+ORD-5798,05-10-2025,Standard,Home Office,Delhi,Office Supplies,Paper,3,0.1,208.83,37.41
+ORD-5799,09-08-2025,Standard,Corporate,Chennai,Technology,Laptops,9,0.0,4828.08,1295.97
+ORD-5800,21-02-2025,First Class,Home Office,Kolkata,Technology,Laptops,3,0.0,1689.97,598.04
+ORD-5801,10-11-2025,Standard,Consumer,Chennai,Office Supplies,Pens,10,0.0,808.43,
+ORD-5802,18-08-2024,Second Class,Corporate,Kolkata,Technology,Accessories,7,0.1,3681.19,556.64
+ORD-5803,13-08-2025,Standard,Consumer,,Furniture,Tables,8,0.3,3116.56,-15.79
+ORD-5804,17-10-2025,Standard,Corporate,Hyderabad,Technology,Accessories,4,0.0,2746.44,686.6
+ORD-5805,18-02-2025,First Class,Corporate,Delhi,Office Supplies,Paper,9,0.0,450.07,125.52
+ORD-5806,18-04-2024,Second Class,Consumer,Mumbai,Technology,Accessories,3,0.0,801.65,230.02
+ORD-5807,24-07-2024,Second Class,Corporate,Chennai,Furniture,Shelves,2,0.0,533.7,197.68
+ORD-5808,26-12-2024,Standard,Home Office,Bengaluru,Furniture,Shelves,2,0.1,744.78,85.72
+ORD-5809,14-07-2024,Standard,Consumer,Mumbai,Office Supplies,Pens,2,0.4,132.44,-5.34
+ORD-5810,05-03-2024,First Class,Consumer,Chennai,Office Supplies,Paper,4,0.0,200.7,59.39
+ORD-5811,29-04-2024,Standard,Home Office,Hyderabad,Office Supplies,Paper,2,0.2,78.19,5.49
+ORD-5812,06-11-2025,Standard,Consumer,Chennai,Furniture,Chairs,9,0.3,4852.97,11.57
+ORD-5813,24-09-2024,Second Class,Consumer,Kolkata,Technology,Accessories,4,0.0,1722.03,445.15
+ORD-5814,06-02-2025,Standard,Corporate,Kolkata,Office Supplies,Binders,1,0.3,41.25,0.43
+ORD-5815,03-11-2024,Second Class,Consumer,Hyderabad,Office Supplies,Paper,10,0.2,530.56,73.65
+ORD-5816,16-07-2025,Second Class,Home Office,Chennai,Technology,Phones,6,0.1,2735.91,348.82
+ORD-5817,11-03-2024,Standard,Corporate,Bengaluru,Office Supplies,Paper,8,0.0,255.47,84.59
+ORD-5818,16-07-2024,Standard,Corporate,Chennai,Technology,Accessories,7,0.0,3729.46,982.54
+ORD-5819,13-02-2025,Standard,Consumer,Mumbai,Furniture,Chairs,9,0.0,3657.98,1239.13
+ORD-5820,15-07-2025,Standard,Home Office,Chennai,Furniture,Chairs,1,0.3,512.52,12.81
+ORD-5821,19-11-2024,Standard,Home Office,Chennai,Office Supplies,Paper,4,0.2,145.33,21.5
+ORD-5822,06-05-2025,Standard,Consumer,Hyderabad,Office Supplies,Paper,4,0.0,289.33,87.15
+ORD-5823,14-07-2025,Standard,Corporate,Hyderabad,Office Supplies,Paper,7,0.1,483.3,112.15
+ORD-5824,26-03-2025,Standard,Home Office,Bengaluru,Furniture,Chairs,10,0.0,2870.67,806.02
+ORD-5825,27-07-2025,Standard,Corporate,Chennai,Office Supplies,Binders,1,0.2,55.1,3.59
+ORD-5826,27-10-2025,Second Class,Home Office,Mumbai,Furniture,Chairs,11,0.1,4680.44,1008.68
+ORD-5827,01-06-2024,Standard,Consumer,Bengaluru,Furniture,Shelves,6,0.3,1632.76,60.52
+ORD-5828,30-10-2024,Standard,Corporate,,Furniture,Tables,10,0.2,2324.51,424.81
+ORD-5829,07-06-2024,Second Class,Corporate,Delhi,Furniture,Tables,11,0.0,4471.81,886.3
+ORD-5830,17-10-2024,Second Class,Consumer,Kolkata,Technology,Phones,2,0.0,690.81,186.98
+ORD-5831,02-01-2024,Second Class,Corporate,Kolkata,Technology,Phones,3,0.1,1250.65,289.12
+ORD-5832,29-04-2025,Second Class,Consumer,Mumbai,Technology,Accessories,9,0.3,4335.07,-180.6
+ORD-5833,13-06-2024,Standard,Corporate,Mumbai,Furniture,Tables,5,0.0,14855.399999999998,571.9
+ORD-5834,07-08-2025,First Class,Corporate,Chennai,Technology,Accessories,5,0.0,2748.44,
+ORD-5835,18-05-2025,Standard,Corporate,Bengaluru,Office Supplies,Paper,4,0.0,205.5,68.93
+ORD-5836,22-08-2024,Standard,Consumer,Bengaluru,Office Supplies,Binders,2,0.0,136.75,33.28
+ORD-5837,13-11-2024,Second Class,Consumer,Kolkata,Furniture,Chairs,10,0.0,3004.47,
+ORD-5838,13-04-2025,Second Class,Home Office,Chennai,Office Supplies,Pens,6,0.0,382.75,124.83
+ORD-5839,18-10-2024,Standard,Corporate,Bengaluru,Office Supplies,Binders,1,0.0,39.82,12.34
+ORD-5840,26-05-2024,Standard,Consumer,Bengaluru,Furniture,Shelves,11,0.1,4226.33,862.07
+ORD-5841,31-01-2024,Second Class,Consumer,Bengaluru,Office Supplies,Pens,2,0.3,109.43,2.0
+ORD-5842,21-01-2025,Second Class,Consumer,Mumbai,Furniture,Chairs,10,0.4,4412.52,-512.49
+ORD-5843,07-01-2025,Standard,Consumer,Chennai,Office Supplies,Paper,8,0.0,412.14,106.34
+ORD-5844,22-06-2025,Standard,Home Office,Chennai,Office Supplies,Pens,5,0.1,215.26,46.95
+ORD-5845,31-03-2024,Standard,Consumer,Kolkata,Technology,Accessories,5,0.2,2410.29,251.63
+ORD-5846,15-02-2024,Same Day,Home Office,Bengaluru,Office Supplies,Pens,1,0.0,60.9,21.49
+ORD-5847,30-05-2025,Standard,Corporate,Kolkata,Office Supplies,Paper,5,0.1,232.79,40.83
+ORD-5848,24-05-2025,Second Class,Corporate,Hyderabad,Office Supplies,Binders,10,0.0,337.62,61.64
+ORD-5849,13-07-2025,Standard,Corporate,Kolkata,Office Supplies,Paper,10,0.0,417.09,110.7
+ORD-5850,11-01-2024,Standard,Corporate,Mumbai,Office Supplies,Binders,11,0.0,669.01,193.96
+ORD-5851,03-04-2025,Second Class,Consumer,Mumbai,Furniture,Tables,8,0.2,1735.94,198.15
+ORD-5852,01-11-2025,Second Class,Consumer,Chennai,Office Supplies,Pens,6,0.0,223.42,62.9
+ORD-5853,18-06-2025,Same Day,Consumer,Mumbai,Technology,Accessories,9,0.1,3151.36,491.23
+ORD-5854,24-11-2024,Standard,Consumer,Kolkata,Furniture,Shelves,3,0.1,1347.79,335.24
+ORD-5855,28-11-2024,Standard,Home Office,Chennai,Office Supplies,Pens,10,0.0,465.87,
+ORD-5856,13-10-2024,Standard,Home Office,Mumbai,Technology,Laptops,6,0.3,3261.27,121.8
+ORD-5857,08-02-2024,Standard,Corporate,Kolkata,Technology,Accessories,5,0.0,2484.65,664.32
+ORD-5858,19-05-2025,Standard,Consumer,Mumbai,Office Supplies,Paper,8,0.0,414.5,95.72
+ORD-5859,11-01-2025,Same Day,Corporate,Mumbai,Office Supplies,Paper,7,0.2,433.6,67.43
+ORD-5860,01-01-2025,Standard,Corporate,Delhi,Office Supplies,Pens,6,0.1,302.55,26.74
+ORD-5861,14-10-2025,Second Class,Consumer,Hyderabad,Furniture,Chairs,10,0.2,3965.45,
+ORD-5862,26-05-2025,Second Class,Consumer,Mumbai,Office Supplies,Binders,4,0.0,185.44,54.94
+ORD-5863,02-11-2025,Standard,Corporate,Bengaluru,Technology,Accessories,10,0.0,3251.99,860.7
+ORD-5864,29-02-2024,Standard,Consumer,Mumbai,Office Supplies,Paper,3,0.2,148.68,19.18
+ORD-5865,28-10-2025,Standard,Consumer,Kolkata,Office Supplies,Pens,5,0.0,234.92,64.6
+ORD-5866,28-01-2025,Standard,Consumer,Kolkata,Office Supplies,Binders,4,0.3,172.42,-1.58
+ORD-5867,08-10-2024,Standard,Consumer,Bengaluru,Furniture,Shelves,3,0.0,1313.46,480.12
+ORD-5868,25-01-2025,Second Class,Corporate,Chennai,Technology,Phones,1,0.0,435.86,117.78
+ORD-5869,26-01-2024,Second Class,Consumer,Kolkata,Office Supplies,Paper,7,0.3,217.0,0.59
+ORD-5870,14-10-2025,Standard,Home Office,Kolkata,Furniture,Shelves,3,0.0,1271.16,299.62
+ORD-5871,16-03-2025,Standard,Home Office,Delhi,Office Supplies,Paper,11,0.0,606.22,151.03
+ORD-5872,28-01-2024,First Class,Corporate,,Furniture,Tables,11,0.0,2155.74,657.66
+ORD-5873,01-10-2025,Standard,Corporate,Delhi,Technology,Phones,4,0.2,1880.77,228.82
+ORD-5874,12-11-2024,Standard,Corporate,Chennai,Furniture,Chairs,1,0.0,370.79,103.52
+ORD-5875,24-03-2024,Second Class,Consumer,Delhi,Office Supplies,Binders,9,0.1,345.35,55.64
+ORD-5876,17-03-2025,Second Class,Home Office,Chennai,Office Supplies,Paper,9,0.2,668.59,84.65
+ORD-5877,18-02-2024,Same Day,Consumer,Hyderabad,Office Supplies,Paper,4,0.1,227.54,27.53
+ORD-5878,20-01-2025,Standard,Corporate,Bengaluru,Technology,Laptops,9,0.2,4416.91,377.66
+ORD-5879,16-06-2025,Second Class,Corporate,Bengaluru,Office Supplies,Paper,2,0.4,147.21,-13.38
+ORD-5880,21-02-2024,Standard,Consumer,,Technology,Accessories,5,0.0,1346.62,330.4
+ORD-5881,07-07-2025,Standard,Consumer,Delhi,Office Supplies,Paper,3,0.3,130.15,2.0
+ORD-5882,19-02-2025,Standard,Corporate,Mumbai,Furniture,Chairs,7,0.1,3293.17,535.25
+ORD-5883,14-08-2024,Standard,Home Office,Chennai,Furniture,Shelves,1,0.0,331.22,81.85
+ORD-5884,04-06-2024,Standard,Consumer,Mumbai,Furniture,Tables,3,0.0,706.28,248.2
+ORD-5885,08-01-2024,Standard,Corporate,Delhi,Furniture,Tables,2,0.0,635.27,196.29
+ORD-5886,16-05-2024,Second Class,Corporate,Kolkata,Office Supplies,Pens,8,0.0,450.97,147.63
+ORD-5887,18-07-2024,Second Class,Corporate,Bengaluru,Office Supplies,Paper,5,0.2,264.29,26.81
+ORD-5888,07-09-2025,Standard,Consumer,Hyderabad,Office Supplies,Paper,8,0.1,289.53,66.01
+ORD-5889,25-12-2024,Standard,Corporate,Delhi,Furniture,Shelves,2,0.0,435.57,135.32
+ORD-5890,18-05-2024,Second Class,Corporate,Bengaluru,Office Supplies,Paper,9,0.3,396.91,23.02
+ORD-5891,04-06-2025,Standard,Home Office,Delhi,Furniture,Chairs,7,0.1,1573.65,447.29
+ORD-5892,14-11-2024,Standard,Corporate,Kolkata,Office Supplies,Pens,6,0.1,204.64,
+ORD-5893,07-08-2025,First Class,Corporate,Chennai,Furniture,Tables,5,0.0,2088.61,605.48
+ORD-5894,09-06-2025,Standard,Consumer,Mumbai,Office Supplies,Paper,11,0.1,576.32,108.06
+ORD-5895,15-10-2025,Standard,Consumer,Hyderabad,Technology,Accessories,7,0.3,2514.26,-329.54
+ORD-5896,10-05-2025,Second Class,Home Office,Mumbai,Furniture,Shelves,10,0.1,4729.92,632.49
+ORD-5897,17-03-2024,Standard,Consumer,Bengaluru,Technology,Phones,3,0.1,1163.67,221.53
+ORD-5898,22-01-2025,Standard,Consumer,,Furniture,Shelves,7,0.1,3197.62,687.44
+ORD-5899,24-10-2024,Second Class,Home Office,Kolkata,Technology,Phones,8,0.1,4117.13,686.02
+ORD-5900,18-07-2025,Second Class,Consumer,Delhi,Office Supplies,Paper,8,0.1,490.11,115.23
+ORD-5449,03-07-2024,Standard,Consumer,Hyderabad,Office Supplies,Paper,10,0.1,545.98,106.76
+ORD-5736,07-07-2025,Standard,Home Office,Bengaluru,Office Supplies,Binders,9,0.2,402.3,50.47
+ORD-5324,02-10-2025,Standard,Consumer,Mumbai,Office Supplies,Pens,5,0.1,340.37,58.33
+ORD-5176,20-09-2024,First Class,Corporate,Chennai,Technology,Laptops,4,0.0,1452.01,426.69
+ORD-5084,08-09-2025,Standard,Consumer,Mumbai,Office Supplies,Paper,9,0.0,686.62,254.83
+ORD-5476,30-05-2024,Standard,Corporate,Kolkata,Technology,Phones,3,0.2,1565.66,227.83
+ORD-5594,19-10-2025,Same Day,Corporate,Chennai,Furniture,Tables,1,0.3,421.69,4.04
+ORD-5049,07-11-2024,Same Day,Corporate,Bengaluru,Furniture,Chairs,4,0.2,1840.63,223.54
+ORD-5466,30-08-2025,Standard,Consumer,Hyderabad,Technology,Accessories,1,0.2,433.22,50.58
+ORD-5522,24-02-2024,Standard,Consumer,Hyderabad,Office Supplies,Binders,2,0.0,96.62,27.59
+ORD-5649,19-09-2024,Standard,Corporate,,Office Supplies,Paper,10,0.1,320.83,69.54
+ORD-5551,04-08-2024,Standard,Corporate,Kolkata,Office Supplies,Pens,6,0.0,393.73,138.16
